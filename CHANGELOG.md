@@ -1,5 +1,18 @@
 # Changelog
 
+## 6.7.4 Preview 1 — 2026-11-28 · Dashboard and stability
+
+- Refreshed current-progress dashboard, clearer navigation and a prominent Run/Stop action.
+- Separate submitted-Reply counters per profile/session, deduplicated by opaque receipts; primary-post counts remain independent.
+- Safer Reply handling for nested dialogs, deeply wrapped editors and Facebook-generated author mentions.
+- Self-comment exclusion before reactions/Reply and immediately before clicking; preserve existing reactions and user drafts.
+- Contextual random comment reactions from configured choices, stronger reaction-label parsing and detailed local diagnostic codes.
+- Consistent cycle/session deadlines for interaction, Reply, publishing and Share; quality rejection no longer triggers unnecessary browser refresh.
+- English installer with Upgrade, fresh Qwen default and preservation of existing settings/model selection. Extension remains **3.2.0**.
+
+Counters record Core-observed submissions, not confirmed public visibility. Real Facebook/browser layouts still require supervised observation; historical picker failures lacked sufficient detail for complete diagnosis.
+
+
 ## 6.7.3 Preview 1 — 2026-11-28 · Reply hotfix
 
 - Fix selected-comment grounding: the selected comment is now supplied as a comment source rather than post body while preferring a comment anchor.

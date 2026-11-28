@@ -2,17 +2,19 @@
 
 Ứng dụng Windows hỗ trợ cấu hình và theo dõi các tác vụ Facebook trên những hồ sơ trình duyệt bạn đã đăng nhập.
 
-**Đây là kho phân phối chính thức, không phải kho source mở.** Tải bộ cài `.exe` tại [Releases](https://github.com/silverznet/SilverZAgents/releases/tag/v6.7.3-preview.1). Các tệp “Source code” do GitHub tự tạo chỉ chứa tài liệu công khai của kho này.
+**Đây là kho phân phối chính thức, không phải kho source mở.** Tải bộ cài `.exe` tại [Releases](https://github.com/silverznet/SilverZAgents/releases/tag/v6.7.4-preview.1). Các tệp “Source code” do GitHub tự tạo chỉ chứa tài liệu công khai của kho này.
 
-## 6.7.3 Preview 1 · Hotfix Reply
+## 6.7.4 Preview 1 · Dashboard và ổn định luồng chạy
 
-- Sửa nguồn ngữ cảnh của Reply: bình luận được chọn được đưa vào đúng danh sách bình luận để bộ soạn lấy căn cứ.
-- Kết thúc bề mặt Reply kể cả khi bản nháp bị loại hoặc không có đích phù hợp.
-- Chỉ trở về bảng tin từ đúng bài đang xử lý, dùng điều hướng đã xác minh. Vẫn dừng nếu tab ra ngoài dự kiến hoặc có bản nháp chưa gửi.
-- Giữ Like trước Reply, chống gửi trùng và bộ đếm bài chính độc lập.
-- Giữ bản sửa giao diện mã hóa 6.7.2; extension **3.2.0**, bộ cài English và **Upgrade**.
+- Dashboard tiến trình mới, điều hướng rõ hơn và nút Chạy/Dừng nổi bật.
+- Bộ đếm Reply riêng theo hồ sơ/phiên, loại sự kiện trùng bằng mã biên nhận; không cộng vào số bài chính.
+- Sửa xử lý popup nhiều lớp, ô Reply nằm sâu và tên người Facebook tự chèn.
+- Loại bình luận của mình trước khi thả cảm xúc/Reply và kiểm tra lại trước cú bấm; giữ nguyên bản nháp, cảm xúc đã có.
+- Chọn cảm xúc bình luận theo ngữ cảnh từ danh sách cấu hình; thêm mã lỗi chi tiết tại máy.
+- Thống nhất thời hạn chạy; bản nháp không đạt không còn gây chuyển trang/F5 không cần thiết.
+- Bộ cài English với Upgrade; cài mới mặc định Qwen, nâng cấp giữ cấu hình/model. Extension **3.2.0**.
 
-Thoát hẳn Agent rồi nâng cấp vào đúng thư mục hiện tại. Sau cập nhật, thử một phiên nhỏ có giám sát. Log client chưa ghi URL thực tế khi dừng nên vẫn cần theo dõi trên Facebook/Cốc Cốc thực tế.
+Thoát hẳn ứng dụng rồi nâng cấp vào đúng thư mục cũ. Bộ đếm là lượt Core ghi nhận gửi, không bảo đảm nội dung đã xuất hiện công khai. Tiếp tục thử phiên nhỏ có giám sát sau nâng cấp.
 
 Đây là bản Preview. Khả năng hoạt động trên mọi máy và mọi giao diện Facebook chưa được chứng nhận; Messenger thực tế vẫn cần kiểm chứng thêm. [Cài đặt/model](INSTALL.md) · [Quản lý](MANAGEMENT.md).
 
@@ -27,7 +29,7 @@ Thoát hẳn Agent rồi nâng cấp vào đúng thư mục hiện tại. Sau c�
 
 ## Cài đặt
 
-1. Tải `SilverZAgents-6.7.3-preview.1-Setup.exe` và `SHA256SUMS.txt`, kiểm tra mã SHA-256.
+1. Tải `SilverZAgents-6.7.4-preview.1-Setup.exe` và `SHA256SUMS.txt`, kiểm tra mã SHA-256.
 2. Chạy bộ cài, chọn thư mục riêng như `D:\Program Files\SilverZAgentsClient`. Cần Internet nếu thiếu runtime hoặc thư viện.
 3. Bộ cài dùng lại Python 3.14 x64 tương thích. Nếu chỉ có Python 3.15/nhánh khác, bộ cài giữ nguyên và có thể cài runtime riêng sau khi bạn chấp nhận giấy phép Python.
 4. Cài extension từ cùng một thư mục `extension` vào từng hồ sơ muốn dùng, kiểm tra bản **3.2.0**.
@@ -37,7 +39,7 @@ Xem [hướng dẫn chi tiết và cài bằng CMD](INSTALL.md). Bấm X chỉ t
 
 ## Trạng thái & dữ liệu
 
-Bản **6.7.3 Preview 1** đang được hoàn thiện. Đã kiểm thử tự động/mô phỏng; chưa nghiệm thu mọi PC khách và mọi giao diện Facebook thực tế. Không bảo đảm bình luận đã xuất hiện chỉ vì đã gửi Enter, cũng không bảo đảm bài được quản trị nhóm phê duyệt.
+Bản **6.7.4 Preview 1** đang được hoàn thiện. Đã kiểm thử tự động/mô phỏng; chưa nghiệm thu mọi PC khách và mọi giao diện Facebook thực tế. Không bảo đảm bình luận đã xuất hiện chỉ vì đã gửi Enter, cũng không bảo đảm bài được quản trị nhóm phê duyệt.
 
 Online gửi phần ngữ cảnh cần thiết tới API bạn chọn và có thể phát sinh phí theo nhà cung cấp. Offline suy luận tại máy sau khi tải model; Facebook vẫn cần mạng. Không kèm tài khoản hay API key. Hồ sơ và đăng nhập thuộc trình duyệt của người dùng. Chia sẻ thống kê kiến thức là tùy chọn, mặc định tắt; không có dịch vụ máy chủ đi kèm bản này.
 
