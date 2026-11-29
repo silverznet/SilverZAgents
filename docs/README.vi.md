@@ -2,9 +2,17 @@
 
 Ứng dụng Windows hỗ trợ cấu hình và theo dõi các tác vụ Facebook trên những hồ sơ trình duyệt bạn đã đăng nhập.
 
-**Đây là kho phân phối chính thức, không phải kho source mở.** Tải bộ cài `.exe` tại [Releases](https://github.com/silverznet/SilverZAgents/releases/tag/v6.8.0-preview.1). Các tệp “Source code” do GitHub tự tạo chỉ chứa tài liệu công khai của kho này.
+**Đây là kho phân phối chính thức, không phải kho source mở.** Tải bộ cài `.exe` tại [Releases](https://github.com/silverznet/SilverZAgents/releases/tag/v6.8.1-preview.1). Các tệp “Source code” do GitHub tự tạo chỉ chứa tài liệu công khai của kho này.
 
-## 6.8.0 Preview 1 · Big Update · Kinh nghiệm vận hành local
+## 6.8.1 Preview 1 · Bộ cài và giao diện
+
+- Kiểm tra tuần tự các thành phần cần thiết; có và tương thích thì dùng lại, thiếu mới cài.
+- Bổ sung WebView2, kiểm tra Visual C++ và tải từ Microsoft có xác minh chữ ký; giữ các Python khác trên máy.
+- Dùng đường dẫn tạm ngắn, lưu log từng bước; yêu cầu restart được báo riêng.
+- Model Offline phải nạp và trả lời thực tế trước khi báo hoàn tất cài đặt.
+- Cập nhật màu sắc, chuyển động và trang giới thiệu. Extension giữ **3.2.0**.
+
+## Kế thừa 6.8.0 · Kinh nghiệm vận hành local
 
 - Phân loại lỗi nội dung, tài khoản, API và trình duyệt trước khi phục hồi.
 - Lưu bộ đếm kết quả ẩn danh tại máy; chỉ đưa hướng dẫn đã có kết quả kiểm tra đạt vào lượt soạn sau. Không tự train trọng số hoặc tự sửa code.
@@ -34,7 +42,7 @@ Thoát hẳn ứng dụng rồi nâng cấp vào đúng thư mục cũ. Bộ đ�
 
 ## Cài đặt
 
-1. Tải `SilverZAgents-6.8.0-preview.1-Setup.exe` và `SHA256SUMS.txt`, kiểm tra mã SHA-256.
+1. Tải `SilverZAgents-6.8.1-preview.1-Setup.exe` và `SHA256SUMS.txt`, kiểm tra mã SHA-256.
 2. Chạy bộ cài, chọn thư mục riêng như `D:\Program Files\SilverZAgentsClient`. Cần Internet nếu thiếu runtime hoặc thư viện.
 3. Bộ cài dùng lại Python 3.14 x64 tương thích. Nếu chỉ có Python 3.15/nhánh khác, bộ cài giữ nguyên và có thể cài runtime riêng sau khi bạn chấp nhận giấy phép Python.
 4. Cài extension từ cùng một thư mục `extension` vào từng hồ sơ muốn dùng, kiểm tra bản **3.2.0**.
