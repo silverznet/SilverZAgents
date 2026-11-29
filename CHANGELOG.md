@@ -1,5 +1,15 @@
 # Changelog
 
+## 6.9.0 Preview 1 — 2026-11-29 · Big Update · Always Live and joined groups
+
+- Application-owned Always Live brain: opening wakes the selected brain; STOP, rest and minimize keep it awake; full exit stops the owned local runtime. Tasks require readiness.
+- Correct provider/Reply failure handling: preserve completed primary work and prevent repeated Home/F5 recovery. One bounded inference-only CPU recovery after a confirmed exited local service; no replay of Facebook writes.
+- Read joined groups through the connected browser, filter the local inventory and select groups for the publishing list. Reviewed departures require explicit consent, frozen targets and uncertainty checks.
+- Approved SilverZ Glass interface, Core-driven session-logo readiness indicator and clearer group inventory/batch actions, with Vietnamese/English, Light/Dark and reduced-motion support.
+- English Upgrade installer, eight-stage prerequisite checks, separate default Qwen download and actual CPU inference verification retained. Extension remains **3.2.0**.
+
+Joined-group inventory does not include keyword discovery or automatic joining. Departures are user-reviewed and are never automatically retried after an uncertain outcome. Missing rows do not prove departure. Online readiness is a last-check result and a startup/configuration test may use tokens. No automatic client updater or hosted service added.
+
 ## 6.8.1 Preview 1 — 2026-11-29 · Installer reliability and interface polish
 
 - Eight-stage installation checks Windows/destination, Visual C++ x64, WebView2, compatible Python, pinned libraries, protected application, selected Offline model and final readiness.
