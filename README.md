@@ -10,7 +10,17 @@ SilverZAgents helps you configure and supervise repeatable Facebook tasks using 
 
 **This is the official distribution and documentation repository.** The proprietary application source is not published here. Download the protected Windows installer from **Releases**. GitHub's automatically generated “Source code” archives contain this repository's public documentation, not the application.
 
-## 6.8.1 Preview 1 · Installer reliability and interface polish
+## 6.9.0 Preview 1 · Big Update · Always Live and group management
+
+- Application-owned Always Live brain: opening wakes the selected brain; STOP, rest and minimize keep it awake; full exit stops the owned local runtime. Tasks require readiness.
+- Correct provider/Reply failure handling: preserve completed primary work and prevent repeated Home/F5 recovery. One bounded inference-only CPU recovery after a confirmed exited local service; no replay of Facebook writes.
+- Read joined groups through the connected browser, filter the local inventory and select groups for the publishing list. Reviewed departures require explicit consent, frozen targets and uncertainty checks.
+- Approved SilverZ Glass interface, Core-driven session-logo readiness indicator and clearer group inventory/batch actions, with Vietnamese/English, Light/Dark and reduced-motion support.
+- English Upgrade installer, eight-stage prerequisite checks, separate default Qwen download and actual CPU inference verification retained. Extension remains **3.2.0**.
+
+Online readiness reflects the last successful check, not continuous cloud availability. A startup/configuration check may use API tokens; healthy polling does not make repeated inference requests. Offline models stay resident while the application is open. A ready brain never starts Facebook work by itself.
+
+## Retained installer checks
 
 - Eight-stage installation checks Windows/destination, Visual C++ x64, WebView2, compatible Python, pinned libraries, protected application, selected Offline model and final readiness.
 - Reuse compatible installed prerequisites and verified downloads; preserve unrelated Python installations, browser profiles, settings and model selection.
@@ -42,6 +52,7 @@ Inbox remains off by default. Live Facebook/Business Suite layouts vary; complet
 |---|---|
 | Reactions & comments | Like, alternating Like/Love, or selected random reactions; prepared text or contextual AI comments |
 | Page / Profile management | Explicit per-connection assignments, relevant notifications, owned-post comment replies, optional inbox, encrypted drafts and uncertain-send review |
+| Joined-group management | Read joined groups, filter the local inventory, select publishing targets and explicitly review departure batches |
 | Group publishing | Status, images, multiple images, text + images, website/Facebook URLs, and Facebook Share workflows |
 | Multiple profiles | Concurrent connected profiles across Chrome, Edge, Brave and Cốc Cốc; independent job details and limits |
 | Run control | One run or loops, time/item limits, scheduled breaks, total stop limits, independent Home or Groups interaction scope and refresh |
@@ -54,10 +65,12 @@ Browser/website behavior may vary by version, account, permissions and Facebook 
 
 ## Get started
 
-1. Download **SilverZAgents-6.8.1-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.8.1 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.8.1-preview.1).
+1. Download **SilverZAgents-6.9.0-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.9.0 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.9.0-preview.1).
 2. Verify the download and run the installer. Internet access is required for missing Python/dependencies and the selected Offline model. See [installation](docs/INSTALL.md).
 3. Enable the included extension in each browser profile you intend to use. All profiles on that PC can use the same installed `extension` folder.
 4. Open a supported Facebook tab in your existing signed-in profile, configure a small task, and start the session yourself.
+
+The selected brain wakes when the application opens. Missing model/runtime or API configuration keeps work unavailable; settings and repair remain accessible. Prepared content does not need AI generation, but work still requires brain readiness.
 
 There are no bundled accounts or API keys. Facebook browser sessions remain in the user's browser. Closing the panel with **X** minimizes it; use **Settings → Exit application** to exit fully.
 
@@ -72,7 +85,7 @@ There are no bundled accounts or API keys. Facebook browser sessions remain in t
 
 ## Preview status
 
-6.8.1 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
+6.9.0 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
 
 Core Python modules are compiled and selected resources are encrypted; browser extension code remains inspectable. Code protection is not a guarantee against reverse engineering. Internal payload signatures are not a Windows Authenticode certificate; Windows may display publisher/reputation warnings. Confirm the source and checksum according to your organization's installation policy.
 
