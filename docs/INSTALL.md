@@ -1,12 +1,20 @@
 # Install SilverZAgents on Windows
 
+## 6.8.1 prerequisite checks
+
+Setup checks each prerequisite, reuses compatible installations, and installs missing components. Python versions outside the supported ABI remain untouched. Pinned Python libraries are checked individually; the private dependency environment is repaired if verification fails. Model files are separate downloads.
+
+Visual C++ x64 installation/repair may require Windows administrator approval. Restart-required returns exit code **3010**; restart and rerun Setup to complete. Normal success returns **0**, failure **1**. Setup never disables antivirus or silently changes long-path policy. Choose a short writable folder if the reported path is too long.
+
+Default log: `runtime/setup.log`. Offline startup diagnostics: `data/setup-model-health.json` and `data/setup-model.log`. Native crash codes are also recorded when runtime stdout is empty. Remove private details before sharing logs; never upload browser credentials or personal profiles.
+
 ## 6.7.1 startup error
 
-If 6.7.1 displays `brandIcons is not defined`, install **6.8.0 Preview 1** into the existing application folder and choose **Upgrade**. The previous protected package omitted an interface resource. Do not delete your data, reinstall browser profiles or manually replace signed application files.
+If 6.7.1 displays `brandIcons is not defined`, install **6.8.1 Preview 1** into the existing application folder and choose **Upgrade**. The previous protected package omitted an interface resource. Do not delete your data, reinstall browser profiles or manually replace signed application files.
 
-## Operational update in 6.8.0
+## Installer update in 6.8.1
 
-Stop jobs and exit the application fully, run the 6.8.0 Setup EXE and select your existing installation folder, then choose **Upgrade**. Optional Reply remains a user choice. Start with a small supervised run after upgrading. A stop caused by an unrelated page, an unsent draft or account verification still requires manual review; do not force repeated sends.
+Stop jobs and exit the application fully, run the 6.8.1 Setup EXE and select your existing installation folder, then choose **Upgrade**. Optional Reply remains a user choice. Start with a small supervised run after upgrading. A stop caused by an unrelated page, an unsent draft or account verification still requires manual review; do not force repeated sends.
 
 ## Requirements
 
@@ -14,7 +22,7 @@ Stop jobs and exit the application fully, run the 6.8.0 Setup EXE and select you
 - Internet access for dependencies, browser/Facebook access, and online AI.
 - This build uses CPython **3.14.10 or a compatible newer 3.14 patch**, x64, with pip and Tk. Python 3.15/3.13, free-threaded and debug builds are not compatible with these compiled modules.
 - The installer detects compatible Python and reuses it. If only an incompatible Python exists, it keeps that installation and can install a private compatible runtime in the chosen application folder after Python-license acceptance.
-- WebView2 Runtime is recommended for the main panel; the application has a Tk compatibility fallback.
+- WebView2 Runtime is required by the normal graphical installer and is checked separately from the Edge browser. Existing registered runtime is reused; a missing runtime is downloaded from Microsoft, signature-checked, installed and rechecked. A Tk compatibility fallback still exists in the application.
 - Local AI models require additional disk/RAM and may benefit from a GPU. Model weights are downloaded separately during Setup (Qwen by default); start with a small task and measure performance on your PC.
 
 ## Download and verify
@@ -24,7 +32,7 @@ Get the `.exe` installer and `SHA256SUMS.txt` from [official Releases](https://g
 In PowerShell, from the download folder:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.8.0-preview.1-Setup.exe
+Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.8.1-preview.1-Setup.exe
 ```
 
 Compare the complete hash with `SHA256SUMS.txt`. This verifies that your download matches the published asset; it is not Windows publisher certification. Do not disable system protections to install the application.
@@ -48,14 +56,14 @@ Do not select the developer source folder, delete the client data folder, or ins
 From Command Prompt, inspect the installer first:
 
 ```cmd
-SilverZAgents-6.8.0-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
-SilverZAgents-6.8.0-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.8.1-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.8.1-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
 ```
 
-For unattended installation, first review the [Python license](https://docs.python.org/3/license.html). The following flag explicitly accepts it if Python must be installed:
+For unattended installation, first review the [Python license](https://docs.python.org/3/license.html) and [Microsoft runtime terms](https://visualstudio.microsoft.com/license-terms/). The following flags explicitly accept the required-runtime terms when installation/repair is needed:
 
 ```cmd
-SilverZAgents-6.8.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --accept-python-license --log "D:\SilverZAgents-setup.log"
+SilverZAgents-6.8.1-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --accept-python-license --accept-vc-license --log "D:\SilverZAgents-setup.log"
 ```
 
 Use `--python "D:\path\python.exe"` to nominate a compatible existing runtime. `--no-shortcut` skips the desktop shortcut. A zero exit code indicates successful setup; check the log for diagnosis or errors.
@@ -86,9 +94,9 @@ Management requires extension **3.2.0**. Reload the extension in every participa
 See [Support](../SUPPORT.md) for a sanitized bug-report checklist.
 
 
-## Offline model installation (6.7.1)
+## Offline model installation (6.8.1)
 
-Setup defaults to **Qwen3 4B** and finishes only after required runtime/model files are present and download checksums match. Model setup errors are visible in the installer log and fail installation; they must not appear as successful completion.
+Setup defaults to **Qwen3 4B** and finishes only after runtime/model download checksums match AND the CPU runtime starts, loads the model and produces a real local inference. Model setup errors are visible in the installer log and fail installation; they must not appear as successful completion.
 
 | Setup choice | Files downloaded separately |
 |---|---|
@@ -100,11 +108,11 @@ Setup defaults to **Qwen3 4B** and finishes only after required runtime/model fi
 Use the model selector in graphical Setup, or add `--model qwen`, `--model deepseek`, `--model vision` or `--model none` in CMD. Omitting this flag (or using `--model auto`) selects Qwen on a fresh installation and verifies/repairs the currently selected model on an upgrade, preserving its selection and task settings. For example:
 
 ```cmd
-start /wait "" SilverZAgents-6.8.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model qwen --no-shortcut --log "D:\SilverZSetup-6.7.1.log"
+start /wait "" SilverZAgents-6.8.1-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model qwen --no-shortcut --log "D:\SilverZSetup-6.7.1.log"
 echo Exit code: %ERRORLEVEL%
 ```
 
-Add `--accept-python-license` only after reviewing the Python license, if no compatible runtime is installed. Existing Python 3.15 is preserved; this native build needs compatible CPython 3.14.10+ x64. Setup does not downgrade the system interpreter or change its PATH.
+Add `--accept-python-license` and `--accept-vc-license` only after reviewing the Python and Microsoft runtime terms when required runtimes must be installed or repaired. The latter flag also covers WebView2 installation. Existing Python 3.15 is preserved; this native build needs compatible CPython 3.14.10+ x64. Setup does not downgrade the system interpreter or change its PATH.
 
 Keep Internet connected and allow several GB for models and dependencies. Verified cached downloads are reused; interrupted downloads can resume. Reload the installed extension **3.2.0** in every intended browser profile. Models can also be installed/repaired later from the Offline panel.
 
