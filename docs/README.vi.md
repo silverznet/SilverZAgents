@@ -2,9 +2,19 @@
 
 Ứng dụng Windows hỗ trợ cấu hình và theo dõi các tác vụ Facebook trên những hồ sơ trình duyệt bạn đã đăng nhập.
 
-**Đây là kho phân phối chính thức, không phải kho source mở.** Tải bộ cài `.exe` tại [Releases](https://github.com/silverznet/SilverZAgents/releases/tag/v6.8.1-preview.1). Các tệp “Source code” do GitHub tự tạo chỉ chứa tài liệu công khai của kho này.
+**Đây là kho phân phối chính thức, không phải kho source mở.** Tải bộ cài `.exe` tại [Releases](https://github.com/silverznet/SilverZAgents/releases/tag/v6.9.0-preview.1). Các tệp “Source code” do GitHub tự tạo chỉ chứa tài liệu công khai của kho này.
 
-## 6.8.1 Preview 1 · Bộ cài và giao diện
+## 6.9.0 Preview 1 · Big Update
+
+- Bộ não Always Live: mở ứng dụng tự đánh thức; STOP, nghỉ hoặc thu nhỏ vẫn giữ bộ não thức; thoát hoàn toàn mới tắt model local thuộc ứng dụng. Nhiệm vụ chỉ chạy khi bộ não sẵn sàng.
+- Sửa lỗi mất kết nối model khi soạn Reply: giữ kết quả bài chính, không quay Home/F5 liên tục và không gửi lại thao tác Facebook.
+- Đọc danh sách nhóm đã tham gia, lọc tại máy, chọn nhóm đưa vào danh sách đăng bài; rời nhóm theo danh sách đã duyệt và xác nhận. Chưa có tìm nhóm theo từ khóa hoặc tự tham gia.
+- Giao diện SilverZ Glass, trạng thái bộ não trên logo phiên và bố trí quản lý nhóm rõ hơn. Giữ Việt/Anh, sáng/tối và giảm chuyển động.
+- Thay “Giải phóng RAM” bằng “Đánh thức / kết nối lại”. Khi chưa sẵn sàng vẫn mở được cài đặt, sửa model và xem lỗi.
+
+Online kiểm tra một lần khi khởi động hoặc đổi cấu hình và có thể dùng token; sẵn sàng là kết quả kiểm tra gần nhất. Offline giữ model trong RAM/VRAM khi ứng dụng còn mở. Bộ não thức không tự bắt đầu Like/Comment. Cài mới mặc định Qwen, nâng cấp giữ dữ liệu; extension **3.2.0**.
+
+## Kế thừa bộ cài và giao diện
 
 - Kiểm tra tuần tự các thành phần cần thiết; có và tương thích thì dùng lại, thiếu mới cài.
 - Bổ sung WebView2, kiểm tra Visual C++ và tải từ Microsoft có xác minh chữ ký; giữ các Python khác trên máy.
@@ -42,7 +52,7 @@ Thoát hẳn ứng dụng rồi nâng cấp vào đúng thư mục cũ. Bộ đ�
 
 ## Cài đặt
 
-1. Tải `SilverZAgents-6.8.1-preview.1-Setup.exe` và `SHA256SUMS.txt`, kiểm tra mã SHA-256.
+1. Tải `SilverZAgents-6.9.0-preview.1-Setup.exe` và `SHA256SUMS.txt`, kiểm tra mã SHA-256.
 2. Chạy bộ cài, chọn thư mục riêng như `D:\Program Files\SilverZAgentsClient`. Cần Internet nếu thiếu runtime hoặc thư viện.
 3. Bộ cài dùng lại Python 3.14 x64 tương thích. Nếu chỉ có Python 3.15/nhánh khác, bộ cài giữ nguyên và có thể cài runtime riêng sau khi bạn chấp nhận giấy phép Python.
 4. Cài extension từ cùng một thư mục `extension` vào từng hồ sơ muốn dùng, kiểm tra bản **3.2.0**.
@@ -52,7 +62,7 @@ Xem [hướng dẫn chi tiết và cài bằng CMD](INSTALL.md). Bấm X chỉ t
 
 ## Trạng thái & dữ liệu
 
-Bản **6.8.0 Preview 1** đang được hoàn thiện. Đã kiểm thử tự động/mô phỏng; chưa nghiệm thu mọi PC khách và mọi giao diện Facebook thực tế. Không bảo đảm bình luận đã xuất hiện chỉ vì đã gửi Enter, cũng không bảo đảm bài được quản trị nhóm phê duyệt.
+Bản **6.9.0 Preview 1** đang được hoàn thiện. Đã kiểm thử tự động/mô phỏng; chưa nghiệm thu mọi PC khách và mọi giao diện Facebook thực tế. Không bảo đảm bình luận đã xuất hiện chỉ vì đã gửi Enter, cũng không bảo đảm bài được quản trị nhóm phê duyệt.
 
 Online gửi phần ngữ cảnh cần thiết tới API bạn chọn và có thể phát sinh phí theo nhà cung cấp. Offline suy luận tại máy sau khi tải model; Facebook vẫn cần mạng. Không kèm tài khoản hay API key. Hồ sơ và đăng nhập thuộc trình duyệt của người dùng. Chia sẻ thống kê kiến thức là tùy chọn, mặc định tắt; không có dịch vụ máy chủ đi kèm bản này.
 
