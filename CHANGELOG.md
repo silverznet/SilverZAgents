@@ -1,5 +1,18 @@
 # Changelog
 
+## 6.8.0 Preview 1 — 2026-11-29 · Big Update · Local operational experience
+
+- Safety-first operational decisions distinguish draft, identity, provider and browser failures before recovery.
+- Local anonymous outcome counters help select reviewed drafting guidance after repeated validated corrections. This is not model training, autonomous code changes or Internet collection.
+- Multi-browser selections survive delayed/partial extension reconnection and autosave.
+- STOP revokes browser commands before worker termination, wakes extension polling promptly, and ignores late activity from stopped jobs.
+- Improved draft correction, image/text semantic checks and short English-language recognition; short optional Reply sources are filtered before AI calls.
+- Reaction hover rechecks stable control coordinates. Prepared content, user speed settings and no-replay guards remain intact.
+- Correct Online fallback reporting: a handled Gemini error is not presented as terminal when the next configured provider succeeds.
+- English Upgrade installer, fresh Qwen default, retained settings/model selection and extension **3.2.0**.
+
+Local operational counters are not uploaded by the shared-knowledge sync. Existing knowledge assistance controls whether this memory is used. No hosted brain, automatic updater or model-weight training is included. Submitted counts are not proof of public visibility. All live Facebook/browser layouts still need supervised observation.
+
 ## 6.7.4 Preview 1 — 2026-11-28 · Dashboard and stability
 
 - Refreshed current-progress dashboard, clearer navigation and a prominent Run/Stop action.

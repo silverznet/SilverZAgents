@@ -10,19 +10,22 @@ SilverZAgents helps you configure and supervise repeatable Facebook tasks using 
 
 **This is the official distribution and documentation repository.** The proprietary application source is not published here. Download the protected Windows installer from **Releases**. GitHub's automatically generated “Source code” archives contain this repository's public documentation, not the application.
 
-## 6.7.4 Preview 1 · Dashboard and workflow stability
+## 6.8.0 Preview 1 · Big Update · Local operational experience
 
-- Refreshed current-progress dashboard, clearer navigation and a prominent Run/Stop action.
-- Separate submitted-Reply counters per profile/session, deduplicated by opaque receipts; primary-post counts remain independent.
-- Safer Reply handling for nested dialogs, deeply wrapped editors and Facebook-generated author mentions.
-- Self-comment exclusion before reactions/Reply and immediately before clicking; preserve existing reactions and user drafts.
-- Contextual random comment reactions from configured choices, stronger reaction-label parsing and detailed local diagnostic codes.
-- Consistent cycle/session deadlines for interaction, Reply, publishing and Share; quality rejection no longer triggers unnecessary browser refresh.
-- English installer with Upgrade, fresh Qwen default and preservation of existing settings/model selection. Extension remains **3.2.0**.
+- Safety-first operational decisions distinguish draft, identity, provider and browser failures before recovery.
+- Local anonymous outcome counters help select reviewed drafting guidance after repeated validated corrections. This is not model training, autonomous code changes or Internet collection.
+- Multi-browser selections survive delayed/partial extension reconnection and autosave.
+- STOP revokes browser commands before worker termination, wakes extension polling promptly, and ignores late activity from stopped jobs.
+- Improved draft correction, image/text semantic checks and short English-language recognition; short optional Reply sources are filtered before AI calls.
+- Reaction hover rechecks stable control coordinates. Prepared content, user speed settings and no-replay guards remain intact.
+- Correct Online fallback reporting: a handled Gemini error is not presented as terminal when the next configured provider succeeds.
+- English Upgrade installer, fresh Qwen default, retained settings/model selection and extension **3.2.0**.
 
-Counters record Core-observed submissions, not confirmed public visibility. Real Facebook/browser layouts still require supervised observation; historical picker failures lacked sufficient detail for complete diagnosis.
+Local operational counters are not uploaded by the shared-knowledge sync. Existing knowledge assistance controls whether this memory is used. No hosted brain, automatic updater or model-weight training is included. Submitted counts are not proof of public visibility. All live Facebook/browser layouts still need supervised observation.
 
 Inbox remains off by default. Live Facebook/Business Suite layouts vary; complete Messenger delivery has not been verified. [Management guide](docs/MANAGEMENT.md).
+
+[Local operational experience guide](docs/OPERATIONS.md).
 
 ## Capabilities
 
@@ -42,7 +45,7 @@ Browser/website behavior may vary by version, account, permissions and Facebook 
 
 ## Get started
 
-1. Download **SilverZAgents-6.7.4-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.7.4 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.7.4-preview.1).
+1. Download **SilverZAgents-6.8.0-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.8.0 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.8.0-preview.1).
 2. Verify the download and run the installer. Internet access is required for missing Python/dependencies and the selected Offline model. See [installation](docs/INSTALL.md).
 3. Enable the included extension in each browser profile you intend to use. All profiles on that PC can use the same installed `extension` folder.
 4. Open a supported Facebook tab in your existing signed-in profile, configure a small task, and start the session yourself.
@@ -60,7 +63,7 @@ There are no bundled accounts or API keys. Facebook browser sessions remain in t
 
 ## Preview status
 
-6.7.4 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
+6.8.0 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
 
 Core Python modules are compiled and selected resources are encrypted; browser extension code remains inspectable. Code protection is not a guarantee against reverse engineering. Internal payload signatures are not a Windows Authenticode certificate; Windows may display publisher/reputation warnings. Confirm the source and checksum according to your organization's installation policy.
 
