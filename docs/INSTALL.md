@@ -1,6 +1,6 @@
 # Install SilverZAgents on Windows
 
-## 6.8.1 prerequisite checks
+## 6.9.0 prerequisite checks
 
 Setup checks each prerequisite, reuses compatible installations, and installs missing components. Python versions outside the supported ABI remain untouched. Pinned Python libraries are checked individually; the private dependency environment is repaired if verification fails. Model files are separate downloads.
 
@@ -10,11 +10,19 @@ Default log: `runtime/setup.log`. Offline startup diagnostics: `data/setup-model
 
 ## 6.7.1 startup error
 
-If 6.7.1 displays `brandIcons is not defined`, install **6.8.1 Preview 1** into the existing application folder and choose **Upgrade**. The previous protected package omitted an interface resource. Do not delete your data, reinstall browser profiles or manually replace signed application files.
+If 6.7.1 displays `brandIcons is not defined`, install **6.9.0 Preview 1** into the existing application folder and choose **Upgrade**. The previous protected package omitted an interface resource. Do not delete your data, reinstall browser profiles or manually replace signed application files.
 
-## Installer update in 6.8.1
+## Installer update in 6.9.0
 
-Stop jobs and exit the application fully, run the 6.8.1 Setup EXE and select your existing installation folder, then choose **Upgrade**. Optional Reply remains a user choice. Start with a small supervised run after upgrading. A stop caused by an unrelated page, an unsent draft or account verification still requires manual review; do not force repeated sends.
+Stop jobs and exit the application fully, run the 6.9.0 Setup EXE and select your existing installation folder, then choose **Upgrade**. Optional Reply remains a user choice. Start with a small supervised run after upgrading. A stop caused by an unrelated page, an unsent draft or account verification still requires manual review; do not force repeated sends.
+
+## Always Live brain in 6.9.0
+
+Opening the app wakes the selected brain. STOP, completed sessions, scheduled rest and X/minimize retain it; **Settings → Exit application** ends work and shuts down the owned local runtime. Work requires readiness, including prepared-content workflows; settings, model installation/repair and diagnostics remain accessible when unavailable. Offline models remain resident in RAM/VRAM until full exit. Select **Wake / reconnect** to retry; the old manual RAM-release action is replaced.
+
+Online startup/configuration checks can use API tokens. Ready is the last successful check, not a guarantee of uninterrupted connectivity. Healthy polling does not send repeated AI requests; after a failed Online check, correct configuration or explicitly reconnect.
+
+If Offline disconnects during Reply, inspect `data/local-server.log` and `data/runtime-health.json`. The app does not replay submitted comments or navigate repeatedly to compensate for a failed model. Do not share raw logs publicly without removing private details.
 
 ## Requirements
 
@@ -32,7 +40,7 @@ Get the `.exe` installer and `SHA256SUMS.txt` from [official Releases](https://g
 In PowerShell, from the download folder:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.8.1-preview.1-Setup.exe
+Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.9.0-preview.1-Setup.exe
 ```
 
 Compare the complete hash with `SHA256SUMS.txt`. This verifies that your download matches the published asset; it is not Windows publisher certification. Do not disable system protections to install the application.
@@ -45,7 +53,7 @@ The `.exe` is a bootstrap installer, not an offline bundle of Python, every depe
 
 ## Upgrade an existing client
 
-Setup is in **English**. Stop active jobs, stop the local model and exit SilverZAgents fully before upgrading. Select the **existing installation folder**. Setup recognizes its publisher-signed installation metadata and shows **Upgrade** after the system check.
+Setup is in **English**. Stop active jobs and exit SilverZAgents fully before upgrading; full exit stops the application's owned local model. Select the **existing installation folder**. Setup recognizes its publisher-signed installation metadata and shows **Upgrade** after the system check.
 
 Upgrade retains application data, settings and the current model selection. The default **Keep current model · verify / repair files** option checks the existing model files and repairs missing downloads; an explicit different model choice changes the selected local model. **Skip model installation** skips this check. Downloads are separate from the EXE. Back up important data locally before updating.
 
@@ -56,14 +64,14 @@ Do not select the developer source folder, delete the client data folder, or ins
 From Command Prompt, inspect the installer first:
 
 ```cmd
-SilverZAgents-6.8.1-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
-SilverZAgents-6.8.1-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.9.0-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.9.0-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
 ```
 
 For unattended installation, first review the [Python license](https://docs.python.org/3/license.html) and [Microsoft runtime terms](https://visualstudio.microsoft.com/license-terms/). The following flags explicitly accept the required-runtime terms when installation/repair is needed:
 
 ```cmd
-SilverZAgents-6.8.1-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --accept-python-license --accept-vc-license --log "D:\SilverZAgents-setup.log"
+SilverZAgents-6.9.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --accept-python-license --accept-vc-license --log "D:\SilverZAgents-setup.log"
 ```
 
 Use `--python "D:\path\python.exe"` to nominate a compatible existing runtime. `--no-shortcut` skips the desktop shortcut. A zero exit code indicates successful setup; check the log for diagnosis or errors.
@@ -94,7 +102,7 @@ Management requires extension **3.2.0**. Reload the extension in every participa
 See [Support](../SUPPORT.md) for a sanitized bug-report checklist.
 
 
-## Offline model installation (6.8.1)
+## Offline model installation (6.9.0)
 
 Setup defaults to **Qwen3 4B** and finishes only after runtime/model download checksums match AND the CPU runtime starts, loads the model and produces a real local inference. Model setup errors are visible in the installer log and fail installation; they must not appear as successful completion.
 
@@ -108,7 +116,7 @@ Setup defaults to **Qwen3 4B** and finishes only after runtime/model download ch
 Use the model selector in graphical Setup, or add `--model qwen`, `--model deepseek`, `--model vision` or `--model none` in CMD. Omitting this flag (or using `--model auto`) selects Qwen on a fresh installation and verifies/repairs the currently selected model on an upgrade, preserving its selection and task settings. For example:
 
 ```cmd
-start /wait "" SilverZAgents-6.8.1-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model qwen --no-shortcut --log "D:\SilverZSetup-6.7.1.log"
+start /wait "" SilverZAgents-6.9.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model qwen --no-shortcut --log "D:\SilverZSetup-6.7.1.log"
 echo Exit code: %ERRORLEVEL%
 ```
 
