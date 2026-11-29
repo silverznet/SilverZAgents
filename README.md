@@ -10,7 +10,16 @@ SilverZAgents helps you configure and supervise repeatable Facebook tasks using 
 
 **This is the official distribution and documentation repository.** The proprietary application source is not published here. Download the protected Windows installer from **Releases**. GitHub's automatically generated “Source code” archives contain this repository's public documentation, not the application.
 
-## 6.8.0 Preview 1 · Big Update · Local operational experience
+## 6.8.1 Preview 1 · Installer reliability and interface polish
+
+- Eight-stage installation checks Windows/destination, Visual C++ x64, WebView2, compatible Python, pinned libraries, protected application, selected Offline model and final readiness.
+- Reuse compatible installed prerequisites and verified downloads; preserve unrelated Python installations, browser profiles, settings and model selection.
+- Install missing WebView2 and required Visual C++ from official Microsoft sources after runtime-license consent, with publisher-signature checks and explicit restart handling.
+- Short temporary paths reduce dependency-install failures on long Windows user paths.
+- Offline setup requires native CPU startup and a real local model response, rather than file presence alone. Silent crashes retain diagnostic exit codes.
+- Updated SilverZ colors, restrained motion and About/contact presentation; extension remains **3.2.0**.
+
+## Retained from 6.8.0 · Local operational experience
 
 - Safety-first operational decisions distinguish draft, identity, provider and browser failures before recovery.
 - Local anonymous outcome counters help select reviewed drafting guidance after repeated validated corrections. This is not model training, autonomous code changes or Internet collection.
@@ -45,7 +54,7 @@ Browser/website behavior may vary by version, account, permissions and Facebook 
 
 ## Get started
 
-1. Download **SilverZAgents-6.8.0-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.8.0 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.8.0-preview.1).
+1. Download **SilverZAgents-6.8.1-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.8.1 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.8.1-preview.1).
 2. Verify the download and run the installer. Internet access is required for missing Python/dependencies and the selected Offline model. See [installation](docs/INSTALL.md).
 3. Enable the included extension in each browser profile you intend to use. All profiles on that PC can use the same installed `extension` folder.
 4. Open a supported Facebook tab in your existing signed-in profile, configure a small task, and start the session yourself.
@@ -63,7 +72,7 @@ There are no bundled accounts or API keys. Facebook browser sessions remain in t
 
 ## Preview status
 
-6.8.0 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
+6.8.1 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
 
 Core Python modules are compiled and selected resources are encrypted; browser extension code remains inspectable. Code protection is not a guarantee against reverse engineering. Internal payload signatures are not a Windows Authenticode certificate; Windows may display publisher/reputation warnings. Confirm the source and checksum according to your organization's installation policy.
 
