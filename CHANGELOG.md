@@ -1,5 +1,14 @@
 # Changelog
 
+## 6.8.1 Preview 1 — 2026-11-29 · Installer reliability and interface polish
+
+- Eight-stage installation checks Windows/destination, Visual C++ x64, WebView2, compatible Python, pinned libraries, protected application, selected Offline model and final readiness.
+- Reuse compatible installed prerequisites and verified downloads; preserve unrelated Python installations, browser profiles, settings and model selection.
+- Install missing WebView2 and required Visual C++ from official Microsoft sources after runtime-license consent, with publisher-signature checks and explicit restart handling.
+- Short temporary paths reduce dependency-install failures on long Windows user paths.
+- Offline setup requires native CPU startup and a real local model response, rather than file presence alone. Silent crashes retain diagnostic exit codes.
+- Updated SilverZ colors, restrained motion and About/contact presentation; extension remains **3.2.0**.
+
 ## 6.8.0 Preview 1 — 2026-11-29 · Big Update · Local operational experience
 
 - Safety-first operational decisions distinguish draft, identity, provider and browser failures before recovery.
