@@ -1,21 +1,50 @@
-# Data and privacy
+# Data & privacy
 
-SilverZAgents uses browser connection metadata to direct user-started tasks to the intended Facebook tab/profile. It does not import/export browser profiles, cookies, passwords or Facebook accounts, or scan browser history/account databases.
+[Documentation](README.md) / Privacy
 
-Task data can include user-provided content, selected post text/comments/images, task configuration, local action reservations, history and logs. Local application data is stored on the user's PC. API keys and local connection credentials use Windows user-bound encryption where supported by the application.
+This page describes the current public preview. It does not promise that Windows, browsers or external AI providers send no telemetry.
 
-Online inference sends the necessary context to the AI service configured by the user; that provider's policies, retention and fees apply. Offline inference uses the installed local model. Facebook/browser traffic and software/model downloads still use the network. This is not a claim that Windows, browsers and third-party providers send no telemetry.
+## Browser-owned identity
 
-The optional shared-knowledge feature is disabled by default. When deliberately configured, it exchanges signed guidance and allowed aggregate workflow statistics; it is not automatic training of a shared model. No hosted knowledge endpoint is included with this preview.
+SilverZAgents receives connection metadata needed to address a user-started job in the intended browser/tab. It does not import/export browser profiles, cookies, passwords or Facebook accounts, or scan browser history/account databases.
 
-## Optional Page / Profile management
+Sign-in and actor selection remain in the user's browser. The application does not switch Facebook identities.
 
-Inbox is off by default. Enabling it authorizes only the explicitly assigned Page/Profile inbox on that browser connection, during an active pinned job. Private access is revoked when the job pauses, stops or ends. The application does not switch Facebook identities. Unsupported or ambiguous actor/thread/message-direction layouts block sends.
+## Data used for work
 
-Management drafts, uncertain-send text and generated-reply cache are encrypted with Windows user-bound DPAPI in the local management database. Event identifiers are hashed. Approved knowledge groups contain only information deliberately entered by the user; customer conversations do not enter the shared-knowledge synchronization system. Generated cache keys are scoped to the assigned asset, channel, context and knowledge revision. No hosted knowledge service or automatic cross-PC upload has been enabled by this release.
+| Category | Handling |
+| --- | --- |
+| Configuration and prepared content | Supplied by the user and stored/used locally for configured tasks |
+| Selected post/comment/image context | Read as needed for the active workflow; may be sent to the selected Online AI provider |
+| Task reservations, history and logs | Local workflow/diagnostic state; may contain task context |
+| API keys and sensitive management records | Windows user-bound protection where implemented |
+| Approved business knowledge | Explicitly supplied reusable facts/FAQ |
+| Operational counters | Fixed anonymous categories/counts, separate from customer conversations |
 
-Online management may send necessary customer-message/comment context to the selected AI provider. Select Offline to keep model inference local after model setup. No raw conversation text is intentionally written to the management activity log; drafts are viewed separately in the application. Protect local data and backups. Encryption is not protection against someone controlling the same Windows account.
+Not all settings, history or logs are encrypted. Protect local files, the Windows account and backups. User-bound encryption does not protect against someone controlling that same Windows account.
 
-Reset/cache cleanup acts on application-owned files only. It does not erase browser logins, content folders, models or task history/memory. Reset removes task/connection settings and UI preferences; cache cleanup preserves settings.
+## Online & Offline
 
-Do not publish API keys, credentials, browser exports, raw task memory/databases, full logs or unredacted personal content in GitHub issues. Contact **hello@silverz.net** for private support arrangements.
+Online inference sends necessary context to the AI service configured by the user. Its policies, retention, fees and limits apply. Optional inbox/comment management may include necessary customer context in these requests.
+
+Offline inference uses the installed local model. Facebook/browser traffic and dependency/model downloads still require network access. Choosing Offline is not a claim of zero network use by the whole PC.
+
+## Optional management access
+
+Inbox is off by default and requires an explicit asset/connection/URL assignment. Access is limited to the active pinned job and revoked on pause, stop or end.
+
+Unsupported actor/thread/direction layouts block sends. Sensitive management drafts, uncertain-send text and cache use Windows DPAPI locally where implemented; event identifiers are hashed. Necessary drafts remain available for review separately from the activity log.
+
+## Knowledge sharing & learning
+
+Shared knowledge is optional and disabled by default. Deliberately configured synchronization exchanges allowed guidance/aggregate workflow data; no hosted endpoint is included in this preview.
+
+Customer conversations are not pooled into that system. Anonymous operational counters remain excluded from upload batches. These mechanisms are not model-weight training or automatic Internet knowledge collection.
+
+## Reset, cache & reporting
+
+User-invoked reset/cache operations affect application-owned files. They do not remove browser sign-ins, content folders, models or task history/memory. Reset removes task/connection settings and UI preferences; cache cleanup preserves settings.
+
+Review diagnostics before sharing. Never post credentials, browser exports, raw task databases, full logs or unredacted private content in GitHub issues.
+
+[Private support arrangements](../SUPPORT.md) · [Security reports](../SECURITY.md) · [Management](MANAGEMENT.md)

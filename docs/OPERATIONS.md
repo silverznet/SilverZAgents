@@ -1,25 +1,39 @@
-# Local operational experience · 6.8
+# Local knowledge & operational experience
 
-SilverZAgents 6.8 adds a small, bounded experience layer for its existing workflows. It does not train the model, browse the Internet for knowledge, write new automation code, or create a hosted brain.
+[Documentation](README.md) / Operational experience
 
-## What changes during use
+SilverZAgents can reuse approved local knowledge and a bounded set of reviewed operational guidance. This is **not automatic model-weight training**, autonomous code improvement or unrestricted Internet collection.
 
-When a draft is rejected, the existing checks provide a correction. The application records one anonymous outcome after the corrected draft passes all applicable checks, including uniqueness acceptance. After at least two validated corrections and more passes than failures for a category, a fixed, reviewed instruction may be included from the first drafting request.
+## Three different kinds of data
 
-A validated draft is not a sent comment, confirmed Facebook delivery or group approval. Failed, skipped and unknown outcomes do not become successful-send examples.
+| Data | Purpose |
+| --- | --- |
+| Approved business knowledge | User-supplied facts/FAQ used for relevant answers |
+| Local operational counters | Anonymous situation/action pass/fail evidence for fixed reviewed guidance |
+| Task history, drafts and logs | Workflow state, review and diagnostics; may contain task context |
 
-Operational decisions classify failures before browser recovery. Identity/account restrictions, unsent drafts and exhausted providers are not repaired by blindly refreshing Facebook. Existing STOP, limits, strict ordering and no-replay rules remain authoritative.
+These should not be described as one shared customer-training database.
 
-## Data and controls
+## How guidance is used
 
-The new `operational_evidence_v1` table in `data/knowledge.sqlite3` contains only fixed situation/action categories and bounded pass/fail counters. It has no account/profile IDs, URLs, post/message text, raw exceptions or images. Other existing application history/logs are separate and may contain task context; review them before sharing.
+Draft rejection supplies a correction. Only validated outcomes contribute success evidence. With sufficient evidence, fixed reviewed guidance can be selected for drafting; the current job uses a frozen policy.
 
-This layer follows the existing local knowledge-assistance setting (`knowledge_enabled`). Turning that assistance off disables new operational lookup/recording. The new table is excluded from existing shared-knowledge upload batches, even if knowledge sharing is enabled. It remains on the user's PC.
+The layer cannot add executable commands, replace browser selectors, relax identity/quality checks or authorize retries. STOP, strict ordering, limits and uncertain-send guards remain authoritative.
 
-Unavailable or damaged experience storage falls back to the normal workflow. Stored rows cannot supply executable commands, replacement selectors or arbitrary prompts. User browser profiles and sign-ins remain browser-owned.
+A validated draft is not a submitted comment. Enter acknowledgement is not confirmed publication. Failed/skipped/unknown actions must not become successful-send examples.
 
-## Expectations
+## Local controls & sharing
 
-Experience selects reviewed drafting advice; it cannot remove quality checks, increase retries, recover every Facebook layout, or guarantee lower latency. A text-only model does not gain image vision from these counters. Measure small supervised sessions on the actual PC.
+Operational assistance follows the local knowledge-assistance setting. The fixed-category counters contain no account IDs, URLs, post/message text or images and remain excluded from shared-knowledge upload batches.
 
-Updates remain manual. Stop jobs and the local model, exit fully and run the official installer in the existing client directory, choosing Upgrade. Reload extension 3.2.0 in the intended browser profiles.
+Other local history/logs are separate and can contain task context. Do not publish raw application databases or logs.
+
+Optional shared knowledge is disabled by default and requires deliberate configuration. This preview supplies no hosted endpoint or automatic cross-PC learning service. Customer conversations are not a shared training corpus.
+
+## Practical expectations
+
+A better-selected prompt may help an existing model handle a known drafting issue. It does not make a text-only model see images, guarantee lower latency or recover every changed Facebook layout.
+
+Use approved context, measure inference separately from browser time, and start with small supervised sessions. [Models & hardware](MODELS.md) explains configuration choices.
+
+[Privacy](PRIVACY.md) · [Management knowledge](MANAGEMENT.md) · [Support](../SUPPORT.md)

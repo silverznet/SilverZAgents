@@ -1,83 +1,77 @@
-# SilverZAgents — Tiếng Việt
+<p align="center"><img src="../assets/silverz-brand.png" width="80" alt="SilverZ"></p>
+<h1 align="center">SilverZAgents</h1>
+<p align="center"><strong>Trợ lý vận hành Facebook trong một không gian làm việc.</strong></p>
+<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/download/v6.10.0-preview.1/SilverZAgents-6.10.0-preview.1-Setup.exe">Tải bộ cài Windows</a> · <a href="README.md">Tài liệu</a> · <a href="../README.md">English</a> · <a href="https://silverz.net">SilverZ.Net</a></p>
 
-Ứng dụng Windows hỗ trợ cấu hình và theo dõi các tác vụ Facebook trên những hồ sơ trình duyệt bạn đã đăng nhập.
+**Phiên bản hiện tại:** [6.10.0 Preview 1 · Big Update](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1)  
+Windows x64 · Online / Offline · Extension **3.2.2** · Giao diện Việt / Anh
 
-**Đây là kho phân phối chính thức, không phải kho source mở.** Tải bộ cài `.exe` tại [Releases](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1). Các tệp “Source code” do GitHub tự tạo chỉ chứa tài liệu công khai của kho này.
+SilverZAgents hỗ trợ công việc Facebook lặp lại trên các hồ sơ trình duyệt bạn đã đăng nhập: thả cảm xúc, bình luận theo ngữ cảnh, Reply tùy chọn, đăng lên nhóm và quản lý Page/Profile được chỉ định. Bạn chọn nhiệm vụ, giới hạn và theo dõi từng phiên; bộ não sẵn sàng không tự bắt đầu thao tác Facebook.
 
-## 6.10.0 Preview 1 · Big Update
+<p align="center"><img src="../assets/screenshots/workspace-light.png" width="310" alt="Tổng quan phiên SilverZAgents với tiến trình và điều khiển"></p>
+<p align="center"><sub>Ảnh giao diện thật với dữ liệu kiểm thử mô phỏng, không phải hoạt động của khách hàng.</sub></p>
 
-- Comment/Reply kết thúc khi nhận phản hồi Enter; ghi nhận lượt gửi trước phần việc tùy chọn, không chờ Facebook xác nhận hiển thị.
-- Cải thiện ngôn ngữ theo nguồn, đúng tác giả/đích Reply và sắp xếp bình luận Mới nhất tùy chọn; thiếu tùy chọn thì dùng thảo luận đang đọc được.
-- Extension **3.2.2** phục hồi đọc khi chạy nền, không chuyển tab người dùng và không tự gửi lại thao tác.
-- Sửa STOP, giới hạn thời gian/số bài giữa các luồng, lỗi provider, tự lưu và thời gian chờ.
-- Sửa nhận nhầm trùng nội dung do cùng câu mở đầu; giữ kiểm tra căn cứ, ngôn ngữ và nội dung thực sự lặp.
-- Cập nhật tổng quan phiên, phân trang nhóm và nhật ký từng hồ sơ/phiên. Giữ bộ cài English, Upgrade và tải Qwen riêng mặc định.
+## Các nhóm chức năng
 
-## Kế thừa 6.9.0 · Always Live
+| Nhóm | Cấu hình được |
+| --- | --- |
+| Tương tác | Like, Like/Tim xen kẽ hoặc cảm xúc ngẫu nhiên; nội dung sẵn hoặc AI |
+| Reply / Follow | Tùy chọn trả lời bình luận của người khác và Follow; giới hạn riêng theo cấu hình |
+| Trang chủ / Nhóm | Phạm vi tương tác độc lập và chu kỳ làm mới có giới hạn |
+| Đăng nhóm | Chữ, ảnh, nhiều ảnh, chữ + ảnh, URL và các luồng Share được hỗ trợ |
+| Quản lý Page/Profile | Chỉ định tài sản, thông báo phù hợp, xử lý bình luận và hộp thư tùy chọn |
+| Đa hồ sơ | Theo dõi từng job, điều kiện dừng riêng, kế thừa hoặc ghi đè cấu hình Global |
+| Điều khiển | Chạy một lần/lặp, phút/số bài, nghỉ định kỳ và STOP |
+| Theo dõi | Nhật ký, thông tin model/tốc độ, con trỏ trong tab và thông báo cuối phiên |
 
-- Bộ não Always Live: mở ứng dụng tự đánh thức; STOP, nghỉ hoặc thu nhỏ vẫn giữ bộ não thức; thoát hoàn toàn mới tắt model local thuộc ứng dụng. Nhiệm vụ chỉ chạy khi bộ não sẵn sàng.
-- Sửa lỗi mất kết nối model khi soạn Reply: giữ kết quả bài chính, không quay Home/F5 liên tục và không gửi lại thao tác Facebook.
-- Đọc danh sách nhóm đã tham gia, lọc tại máy, chọn nhóm đưa vào danh sách đăng bài; rời nhóm theo danh sách đã duyệt và xác nhận. Chưa có tìm nhóm theo từ khóa hoặc tự tham gia.
-- Giao diện SilverZ Glass, trạng thái bộ não trên logo phiên và bố trí quản lý nhóm rõ hơn. Giữ Việt/Anh, sáng/tối và giảm chuyển động.
-- Thay “Giải phóng RAM” bằng “Đánh thức / kết nối lại”. Khi chưa sẵn sàng vẫn mở được cài đặt, sửa model và xem lỗi.
+## Cài mới hoặc nâng cấp
 
-Online kiểm tra một lần khi khởi động hoặc đổi cấu hình và có thể dùng token; sẵn sàng là kết quả kiểm tra gần nhất. Offline giữ model trong RAM/VRAM khi ứng dụng còn mở. Bộ não thức không tự bắt đầu Like/Comment. Cài mới mặc định Qwen, nâng cấp giữ dữ liệu; extension **3.2.2**.
+1. Tải EXE và SHA256SUMS.txt từ [Release chính thức](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1); đối chiếu mã SHA-256.
+2. Cài vào thư mục ứng dụng riêng. Không cài vào source master hay thư mục hồ sơ trình duyệt.
+3. Bộ cài kiểm tra thành phần tương thích; có thì dùng lại, thiếu mới xử lý. Python khác trên máy được giữ nguyên.
+4. Cài mới mặc định tải Qwen riêng. Chọn DeepSeek, Vision hoặc bỏ qua model theo nhu cầu.
+5. Nâng cấp: STOP → thoát hẳn app → chọn đúng thư mục cũ → **Upgrade**.
+6. **Reload extension 3.2.2** trên từng hồ sơ muốn sử dụng.
 
-## Kế thừa bộ cài và giao diện
+Model Offline phải nạp và phản hồi thực tế trước khi bộ cài báo hoàn tất. Bộ cài cần Internet khi thiếu thành phần/model. Đây không phải gói chứa sẵn mọi thứ.
 
-- Kiểm tra tuần tự các thành phần cần thiết; có và tương thích thì dùng lại, thiếu mới cài.
-- Bổ sung WebView2, kiểm tra Visual C++ và tải từ Microsoft có xác minh chữ ký; giữ các Python khác trên máy.
-- Dùng đường dẫn tạm ngắn, lưu log từng bước; yêu cầu restart được báo riêng.
-- Model Offline phải nạp và trả lời thực tế trước khi báo hoàn tất cài đặt.
-- Cập nhật màu sắc, chuyển động và trang giới thiệu. Extension giữ **3.2.2**.
+[Hướng dẫn cài đặt/CMD](INSTALL.md) · [Chạy phiên đầu tiên](GETTING-STARTED.md)
 
-## Kế thừa 6.8.0 · Kinh nghiệm vận hành local
+## Chọn bộ não
 
-- Phân loại lỗi nội dung, tài khoản, API và trình duyệt trước khi phục hồi.
-- Lưu bộ đếm kết quả ẩn danh tại máy; chỉ đưa hướng dẫn đã có kết quả kiểm tra đạt vào lượt soạn sau. Không tự train trọng số hoặc tự sửa code.
-- Giữ hồ sơ đã chọn khi extension kết nối chậm/từng phần và khi tự lưu.
-- STOP thu hồi lệnh trước khi dừng worker, đánh thức kết nối chờ và ngăn trạng thái đến muộn.
-- Cải thiện sửa bản nháp, kiểm tra ngữ cảnh ảnh/chữ và ngôn ngữ; không gọi AI cho nguồn Reply quá ngắn để xác minh.
-- Kiểm tra lại tọa độ hover cảm xúc; giữ nội dung dựng sẵn, tốc độ đã chọn và chống gửi lại.
-- Chỉ báo lỗi API cuối khi chuỗi dự phòng thực sự thất bại.
-- Bộ cài English với Upgrade; cài mới mặc định Qwen, nâng cấp giữ thiết lập/model. Extension **3.2.2**.
+- **Online:** nhập key riêng, chọn provider/model; dự phòng qua các nhà cung cấp đã cấu hình. Có thể phát sinh phí và giới hạn theo dịch vụ.
+- **Offline:** Qwen, DeepSeek Distill hoặc model Vision khả dụng sau khi tải riêng. Hiệu năng phụ thuộc PC và số job.
+- **Nội dung dựng sẵn:** dùng nguyên văn nội dung/ảnh được cung cấp, không gọi AI để tạo nội dung.
 
-Bộ đếm kinh nghiệm mới chỉ ở local, không đi vào gói đồng bộ kho chung. Không thu thập Internet, train model, thêm server brain hay tự cập nhật client. Vẫn cần giám sát các giao diện Facebook thực tế; lượt gửi không bảo đảm nội dung xuất hiện công khai.
+Ngôn ngữ giao diện không quyết định ngôn ngữ Agent viết. AI phải bám ngôn ngữ của nguồn bài/ảnh/bình luận; thiếu bằng chứng phù hợp có thể dừng thay vì bịa nội dung.
 
-Thoát hẳn ứng dụng rồi nâng cấp vào đúng thư mục cũ. Bộ đếm là lượt Core ghi nhận gửi, không bảo đảm nội dung đã xuất hiện công khai. Tiếp tục thử phiên nhỏ có giám sát sau nâng cấp.
+[Model & phần cứng](MODELS.md) · [Quy trình & giới hạn](WORKFLOWS.md)
 
-Đây là bản Preview. Khả năng hoạt động trên mọi máy và mọi giao diện Facebook chưa được chứng nhận; Messenger thực tế vẫn cần kiểm chứng thêm. [Cài đặt/model](INSTALL.md) · [Quản lý](MANAGEMENT.md).
+## Điểm mới của 6.10
 
-[Chi tiết cơ chế kinh nghiệm local](OPERATIONS.md).
+- Comment/Reply hoàn tất khi Enter được phản hồi; không chờ xác nhận hiển thị.
+- Cải thiện ngôn ngữ, đúng đích/tác giả Reply và kết nối tab chạy nền.
+- Củng cố STOP, giới hạn phiên, lỗi provider và tự lưu.
+- Sửa nhận nhầm trùng nội dung chỉ vì cùng câu mở đầu.
+- Cập nhật tổng quan, phân trang nhóm và nhật ký từng hồ sơ/phiên.
 
-## Chức năng
+[Nhật ký phiên bản](../CHANGELOG.md)
 
-- Like, Like/Tim xen kẽ hoặc chọn cảm xúc ngẫu nhiên; bình luận bằng nội dung dựng sẵn hoặc AI theo ngữ cảnh.
-- Đăng chữ, ảnh, nhiều ảnh, chữ + ảnh, URL và Share vào danh sách nhóm; số bài mỗi nhóm tùy chỉnh.
-- Đa hồ sơ/đa trình duyệt Chrome, Edge, Brave, Cốc Cốc; theo dõi từng job và điều kiện dừng riêng.
-- Chạy một lần/lặp, theo phút/số bài, nghỉ định kỳ rồi tiếp tục, tổng điều kiện dừng, phạm vi Nhóm hoặc Trang chủ độc lập và F5.
-- Bộ não Online với các API được người dùng cấu hình; Offline với model local tải riêng. Nội dung dựng sẵn và đăng chỉ ảnh không cần AI tạo nội dung.
-- Nhật ký, bộ nhớ, ngôn ngữ Việt/Anh, sáng/tối, thông báo cuối phiên và ghi nhớ cửa sổ.
+## Dữ liệu & giới hạn
 
-## Cài đặt
+Tài khoản, hồ sơ, cookie và mật khẩu thuộc trình duyệt của người dùng; ứng dụng không nhập/xuất hoặc sao chép các dữ liệu đăng nhập đó. Cấu hình, lịch sử nhiệm vụ và nhật ký ứng dụng nằm tại máy và vẫn cần được bảo vệ.
 
-1. Tải `SilverZAgents-6.10.0-preview.1-Setup.exe` và `SHA256SUMS.txt`, kiểm tra mã SHA-256.
-2. Chạy bộ cài, chọn thư mục riêng như `D:\Program Files\SilverZAgentsClient`. Cần Internet nếu thiếu runtime hoặc thư viện.
-3. Bộ cài dùng lại Python 3.14 x64 tương thích. Nếu chỉ có Python 3.15/nhánh khác, bộ cài giữ nguyên và có thể cài runtime riêng sau khi bạn chấp nhận giấy phép Python.
-4. Cài extension từ cùng một thư mục `extension` vào từng hồ sơ muốn dùng, kiểm tra bản **3.2.2**.
-5. Mở tab Facebook bằng tài khoản của bạn, đặt tác vụ nhỏ rồi chủ động bấm bắt đầu.
+Online có thể gửi ngữ cảnh cần thiết tới provider bạn chọn. Hộp thư mặc định tắt, chỉ dùng khi chủ động cấu hình đúng Page/Profile. Dữ liệu khách hàng không phải kho training chung.
 
-Xem [hướng dẫn chi tiết và cài bằng CMD](INSTALL.md). Bấm X chỉ thu nhỏ xuống taskbar; thoát hẳn tại **Cài đặt → Thoát hoàn toàn**.
+Đây là bản **Preview**. Đã kiểm thử tự động, giao diện compiled/client, cài Qwen CPU và Upgrade; chưa chứng nhận mọi PC hoặc giao diện Facebook thực tế. Lượt gửi không bảo đảm đã xuất bản/phê duyệt. Messenger/Business Suite vẫn phụ thuộc giao diện được hỗ trợ.
 
-## Trạng thái & dữ liệu
+Kho này công bố tài liệu và bộ cài đã bảo vệ mã, không phải source mở. Chưa có tự cập nhật client, dịch vụ server brain hoặc tự train trọng số model. Chữ ký kiểm tra gói không phải chứng thư Windows Authenticode.
 
-Bản **6.10.0 Preview 1** đang được hoàn thiện. Đã kiểm thử tự động/mô phỏng; chưa nghiệm thu mọi PC khách và mọi giao diện Facebook thực tế. Không bảo đảm bình luận đã xuất hiện chỉ vì đã gửi Enter, cũng không bảo đảm bài được quản trị nhóm phê duyệt.
+## Cần hỗ trợ?
 
-Online gửi phần ngữ cảnh cần thiết tới API bạn chọn và có thể phát sinh phí theo nhà cung cấp. Offline suy luận tại máy sau khi tải model; Facebook vẫn cần mạng. Không kèm tài khoản hay API key. Hồ sơ và đăng nhập thuộc trình duyệt của người dùng. Chia sẻ thống kê kiến thức là tùy chọn, mặc định tắt; không có dịch vụ máy chủ đi kèm bản này.
+[Chẩn đoán lỗi](TROUBLESHOOTING.md) · [Quản lý Page/Profile](MANAGEMENT.md) · [Quyền riêng tư](PRIVACY.md) · [Gửi báo lỗi](../SUPPORT.md)
 
-Source master không được công bố. Lõi Python đã biên dịch, một số tài nguyên đã mã hóa; extension vẫn có thể được xem. Không có biện pháp chống dịch ngược tuyệt đối. Chữ ký kiểm tra gói không phải chứng thư Windows Authenticode.
+Bấm **X** thu nhỏ xuống taskbar. Chọn **Cài đặt → Thoát hoàn toàn** để đóng hẳn và tắt runtime local thuộc ứng dụng.
 
-Chưa có tự cập nhật client hoặc kích hoạt bản quyền thương mại. Tải và cài bản cập nhật thủ công từ Releases. Chỉ thao tác trên tài khoản/nội dung bạn có quyền quản lý, tôn trọng nội quy nhóm và điều khoản nền tảng.
-
-© 2026 SilverZ.Net · Lập trình bởi Phạm Hồng Quang  
-Liên hệ: **hello@silverz.net** · https://silverz.net
+© 2026 **SilverZ.Net** · Lập trình bởi **Phạm Hồng Quang**  
+[hello@silverz.net](mailto:hello@silverz.net) · [silverz.net](https://silverz.net)

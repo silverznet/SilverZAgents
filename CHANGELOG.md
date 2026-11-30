@@ -1,5 +1,7 @@
 # Changelog
 
+User-facing release history. Start with the [current preview](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1) or the [documentation](docs/README.md). Historical entries do not mean older installers remain available for download.
+
 ## 6.10.0 Preview 1 — 2026-11-30 · Big Update · Workflow reliability
 
 - Comment and Reply finish on acknowledged Enter; submitted progress is recorded before optional work, without waiting for Facebook publication visibility.

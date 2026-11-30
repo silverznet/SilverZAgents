@@ -1,42 +1,57 @@
 # Page / Profile management
 
-Available in **6.0.0 Preview 1**, requiring extension **3.1.0**.
+[Documentation](README.md) / Management
 
-## Set up
+**Current preview:** 6.10.0 Preview 1 · **Bundled extension:** 3.2.2
 
-1. Open a public Facebook tab in your existing signed-in browser profile. Reload the installed extension after an update.
-2. In Task → Interaction & Page / Profile management choose interaction only, management only, or interaction → management. Combined mode enters management after a successful interaction cycle; errors and session stops take priority.
-3. Assign the selected connection, or use the management button on each multitasking profile row. Enter its Page/Profile root URL, stable asset ID where known and exact current actor name. Switch Facebook identity manually beforehand if needed. Do not assign one asset to multiple simultaneous jobs.
-4. Enable comments, relevant notifications and/or inbox. Choose inspect, draft or auto-reply independently for comments and messages. Start with **draft** and a small time/item cap.
-5. Select a shared approved knowledge group and optionally provide the exact post URLs to monitor, one per line. Otherwise the adapter uses attributable rendered posts.
+Management is a distinct, explicitly assigned workflow. It can inspect relevant notifications, handle comments on assigned posts and optionally process supported inbox threads. It does not switch Facebook identities or take ownership of browser profiles.
+
+## Set up the assignment
+
+1. Open the intended signed-in browser profile and manually select the correct Facebook actor if needed.
+2. Choose management-only or an available combined routine in task settings.
+3. Assign the exact Page/Profile public URL, known asset ID where applicable and current actor name to that connection.
+4. Enable only the channels you want: comments, relevant notifications and/or inbox.
+5. Begin with **draft** delivery and a small time/item cap.
+6. Provide approved business information and optional post URLs to monitor.
+
+Do not assign the same asset to simultaneous jobs. Management-only disables unrelated interaction work; combined routines use bounded phases and retain global stop/deadline checks.
+
+## Delivery policies
+
+| Policy | Behavior |
+| --- | --- |
+| Inspect | Read supported items and report findings |
+| Draft | Prepare for review; do not send |
+| Auto-reply | Send only when supported identity/context/quality checks pass |
+
+Drafts are read-only/copy for manual review. Changing to auto does not send earlier stored drafts automatically. An uncertain outcome is kept separate and must not be automatically repeated.
+
+In supported Business Suite comment handling, reaction/reply behavior follows delivery policy. Moving a thread to **Done** requires complete visible work and verified state. Drafts, incomplete scans and uncertain sends must not be marked Done.
 
 ## Optional inbox
 
-Inbox is **off by default**, requires a verified actor name and an explicit permitted URL. Page inbox uses `https://business.facebook.com/latest/inbox?asset_id=YOUR_PAGE_ID`; the ID must match the assigned Page. Profile inbox uses `https://www.facebook.com/messages/`. Do not paste login links or credentials.
+Inbox is **off by default**. Enable it deliberately for the assigned connection and exact permitted inbox URL.
 
-The conservative adapter requires stable message IDs and explicit incoming/outgoing direction, verifies the active actor and thread, and ignores a last outgoing message. If this evidence is unavailable, it reports unsupported rather than guessing. This preview has simulated-browser coverage; the inbox adapter has not been validated against every real Facebook or Business Suite layout.
+- Page: `https://business.facebook.com/latest/inbox?asset_id=YOUR_PAGE_ID`; the ID must match the assignment.
+- Profile: `https://www.facebook.com/messages/`.
 
-## Shared knowledge and token use
+The adapter checks actor, thread and incoming/outgoing direction, and ignores a last outgoing message. Unsupported or ambiguous layouts report a limitation rather than guessing. Access is limited to the active assigned job.
 
-Enter approved business information only. FAQ lines use `Question | Answer`. An exact normalized question match uses the approved answer verbatim without AI generation. Other questions retrieve a bounded selection of relevant information for the configured model. AI follows the customer language; the interface language does not select reply language.
+Real Messenger/Business Suite layouts vary. Complete inbox reading/sending is not verified on every live layout; validate a small draft-only session before considering auto delivery.
 
-Knowledge groups can be reused by related assigned assets on the PC. Customer conversations are not a shared training set. Generated cache is encrypted, expires after 24 hours and is scoped by asset, channel, context and knowledge version. No automatic cross-PC upload or hosted knowledge service is included.
+## Business knowledge
 
-## Review and limits
+Provide approved facts such as products, service scope, hours, delivery policy and escalation contacts. Do not supply invented stock, prices or commitments.
 
-Management-only respects its phase cap and applicable cycle limit. Combined mode has its own bounded management phase; global Stop and session deadlines remain active. Processed-item totals include inspections, saved drafts and Enter submissions. The activity log separates these; they are not confirmed Facebook deliveries.
+FAQ input uses `Question | Answer`. An exact normalized match uses the approved answer without AI generation. Other questions retrieve bounded relevant context for the configured model. Replies follow the customer's source language, independently of interface language.
 
-Draft view is read-only/copy for manual review. Switching to auto does not automatically send previous drafts. Uncertain submissions are shown separately: inspect Facebook before a manual resend. The app reserves an event before sending and will not automatically replay an interrupted send. It leaves existing user drafts untouched.
+Related assets can explicitly reuse approved local knowledge groups. Customer conversations are not pooled into a shared training set. No hosted knowledge endpoint is included.
 
-Only attributable rendered posts/comments and recognized controls are processed. Hidden/unloaded content, insufficient approved facts, changed actor/thread/context, account restrictions and unsupported layouts can require manual handling. Do not use auto-reply for cases requiring human judgment without review.
+## Counts & records
 
-[Installation](INSTALL.md) · [Privacy](PRIVACY.md) · [Support](../SUPPORT.md)
+Management totals include processed inspections, saved drafts and acknowledged submissions. They do not all represent sent messages. Global limits include prior composed work; provider failure stops repeated inference over remaining conversations.
 
+Sensitive drafts/cache records use Windows user-bound protection where implemented. Protect the Windows account and local backups. Review uncertain outcomes in the app and on Facebook before any manual resend.
 
-## 6.4 routine and Business Suite
-
-Choose interaction only, management only, interaction → management, or **Manage → Groups → Home**. Assign the exact asset to each connected profile. Routine phases have separate limits; global Stop/deadlines remain authoritative. Reload extension **3.2.0** in each browser profile.
-
-Business Suite comment handling is configured separately from opt-in Inbox. Like/reaction and reply/draft/check behavior follow the selected delivery policy. Draft mode does not send a reply or a combined reaction. Moving a thread to Done requires complete visible work and verified state; drafts, incomplete scans and uncertain sends must not be marked Done. New comment batches can be processed without replaying a previous batch.
-
-FAQ and approved business context may be shared explicitly; customer conversation history is not pooled for training. Real Messenger reading/sending remains layout-dependent and has not been fully verified. Test a small draft-only session first and review output.
+[Privacy](PRIVACY.md) · [Workflows](WORKFLOWS.md) · [Troubleshooting](TROUBLESHOOTING.md)
