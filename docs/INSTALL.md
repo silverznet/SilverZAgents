@@ -1,6 +1,6 @@
 # Install SilverZAgents on Windows
 
-## 6.9.0 prerequisite checks
+## 6.10.0 prerequisite checks
 
 Setup checks each prerequisite, reuses compatible installations, and installs missing components. Python versions outside the supported ABI remain untouched. Pinned Python libraries are checked individually; the private dependency environment is repaired if verification fails. Model files are separate downloads.
 
@@ -10,13 +10,13 @@ Default log: `runtime/setup.log`. Offline startup diagnostics: `data/setup-model
 
 ## 6.7.1 startup error
 
-If 6.7.1 displays `brandIcons is not defined`, install **6.9.0 Preview 1** into the existing application folder and choose **Upgrade**. The previous protected package omitted an interface resource. Do not delete your data, reinstall browser profiles or manually replace signed application files.
+If 6.7.1 displays `brandIcons is not defined`, install **6.10.0 Preview 1** into the existing application folder and choose **Upgrade**. The previous protected package omitted an interface resource. Do not delete your data, reinstall browser profiles or manually replace signed application files.
 
-## Installer update in 6.9.0
+## Installer update in 6.10.0
 
-Stop jobs and exit the application fully, run the 6.9.0 Setup EXE and select your existing installation folder, then choose **Upgrade**. Optional Reply remains a user choice. Start with a small supervised run after upgrading. A stop caused by an unrelated page, an unsent draft or account verification still requires manual review; do not force repeated sends.
+Stop jobs and exit the application fully, run the 6.10.0 Setup EXE and select your existing installation folder, then choose **Upgrade**. Optional Reply remains a user choice. Start with a small supervised run after upgrading. A stop caused by an unrelated page, an unsent draft or account verification still requires manual review; do not force repeated sends.
 
-## Always Live brain in 6.9.0
+## Always Live brain in 6.10.0
 
 Opening the app wakes the selected brain. STOP, completed sessions, scheduled rest and X/minimize retain it; **Settings → Exit application** ends work and shuts down the owned local runtime. Work requires readiness, including prepared-content workflows; settings, model installation/repair and diagnostics remain accessible when unavailable. Offline models remain resident in RAM/VRAM until full exit. Select **Wake / reconnect** to retry; the old manual RAM-release action is replaced.
 
@@ -40,7 +40,7 @@ Get the `.exe` installer and `SHA256SUMS.txt` from [official Releases](https://g
 In PowerShell, from the download folder:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.9.0-preview.1-Setup.exe
+Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.10.0-preview.1-Setup.exe
 ```
 
 Compare the complete hash with `SHA256SUMS.txt`. This verifies that your download matches the published asset; it is not Windows publisher certification. Do not disable system protections to install the application.
@@ -64,14 +64,14 @@ Do not select the developer source folder, delete the client data folder, or ins
 From Command Prompt, inspect the installer first:
 
 ```cmd
-SilverZAgents-6.9.0-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
-SilverZAgents-6.9.0-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.10.0-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.10.0-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
 ```
 
 For unattended installation, first review the [Python license](https://docs.python.org/3/license.html) and [Microsoft runtime terms](https://visualstudio.microsoft.com/license-terms/). The following flags explicitly accept the required-runtime terms when installation/repair is needed:
 
 ```cmd
-SilverZAgents-6.9.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --accept-python-license --accept-vc-license --log "D:\SilverZAgents-setup.log"
+SilverZAgents-6.10.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --accept-python-license --accept-vc-license --log "D:\SilverZAgents-setup.log"
 ```
 
 Use `--python "D:\path\python.exe"` to nominate a compatible existing runtime. `--no-shortcut` skips the desktop shortcut. A zero exit code indicates successful setup; check the log for diagnosis or errors.
@@ -81,13 +81,13 @@ Use `--python "D:\path\python.exe"` to nominate a compatible existing runtime. `
 1. Open the browser's extension management page yourself.
 2. Enable Developer mode and load the installed application's `extension` folder as an unpacked extension.
 3. Repeat for each intended browser profile. Use the same folder; do not copy a separate extension tree for every browser.
-4. Check **extension 3.2.0**. After an update, Reload it in each profile where it was already running.
+4. Check **extension 3.2.2**. After an update, Reload it in each profile where it was already running.
 5. Keep your existing Facebook login in the browser. Open the intended tab and start a small test task from the panel.
 
 The application does not import/export cookies, passwords or browser profiles. When idle/finished, the extension removes its own overlays and detaches debugging while retaining readiness for the next explicit run. Manual debugger cancellation requires a new start; restrictions/login/CAPTCHA may require you to intervene.
 
 ## Configure Page/Profile management
-Management requires extension **3.2.0**. Reload the extension in every participating browser profile, then assign the exact public Page/Profile URL and current actor identity under **Task → Interaction & Page/Profile management**. Start in **draft** mode with a small limit. Inbox remains off until deliberately enabled with the exact permitted inbox URL. The app does not switch Facebook identities. See the [management guide](MANAGEMENT.md) for bounds, privacy, and unsupported layouts.
+Management requires extension **3.2.2**. Reload the extension in every participating browser profile, then assign the exact public Page/Profile URL and current actor identity under **Task → Interaction & Page/Profile management**. Start in **draft** mode with a small limit. Inbox remains off until deliberately enabled with the exact permitted inbox URL. The app does not switch Facebook identities. See the [management guide](MANAGEMENT.md) for bounds, privacy, and unsupported layouts.
 ## Updates and troubleshooting
 
 - Stop active jobs and exit fully before updating. Do not delete `data` to update. Back up important application data locally first; never upload it to a public issue.
@@ -102,7 +102,7 @@ Management requires extension **3.2.0**. Reload the extension in every participa
 See [Support](../SUPPORT.md) for a sanitized bug-report checklist.
 
 
-## Offline model installation (6.9.0)
+## Offline model installation (6.10.0)
 
 Setup defaults to **Qwen3 4B** and finishes only after runtime/model download checksums match AND the CPU runtime starts, loads the model and produces a real local inference. Model setup errors are visible in the installer log and fail installation; they must not appear as successful completion.
 
@@ -116,13 +116,13 @@ Setup defaults to **Qwen3 4B** and finishes only after runtime/model download ch
 Use the model selector in graphical Setup, or add `--model qwen`, `--model deepseek`, `--model vision` or `--model none` in CMD. Omitting this flag (or using `--model auto`) selects Qwen on a fresh installation and verifies/repairs the currently selected model on an upgrade, preserving its selection and task settings. For example:
 
 ```cmd
-start /wait "" SilverZAgents-6.9.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model qwen --no-shortcut --log "D:\SilverZSetup-6.7.1.log"
+start /wait "" SilverZAgents-6.10.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model qwen --no-shortcut --log "D:\SilverZSetup-6.7.1.log"
 echo Exit code: %ERRORLEVEL%
 ```
 
 Add `--accept-python-license` and `--accept-vc-license` only after reviewing the Python and Microsoft runtime terms when required runtimes must be installed or repaired. The latter flag also covers WebView2 installation. Existing Python 3.15 is preserved; this native build needs compatible CPython 3.14.10+ x64. Setup does not downgrade the system interpreter or change its PATH.
 
-Keep Internet connected and allow several GB for models and dependencies. Verified cached downloads are reused; interrupted downloads can resume. Reload the installed extension **3.2.0** in every intended browser profile. Models can also be installed/repaired later from the Offline panel.
+Keep Internet connected and allow several GB for models and dependencies. Verified cached downloads are reused; interrupted downloads can resume. Reload the installed extension **3.2.2** in every intended browser profile. Models can also be installed/repaired later from the Offline panel.
 
 Stop jobs and exit fully before updating an existing client. Personal browser profiles and login sessions remain browser-owned. Automatic client updates are not included.
 
