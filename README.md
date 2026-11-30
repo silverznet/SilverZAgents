@@ -10,13 +10,23 @@ SilverZAgents helps you configure and supervise repeatable Facebook tasks using 
 
 **This is the official distribution and documentation repository.** The proprietary application source is not published here. Download the protected Windows installer from **Releases**. GitHub's automatically generated “Source code” archives contain this repository's public documentation, not the application.
 
-## 6.9.0 Preview 1 · Big Update · Always Live and group management
+## 6.10.0 Preview 1 · Big Update · Workflow reliability
+
+- Comment and Reply finish on acknowledged Enter; submitted progress is recorded before optional work, without waiting for Facebook publication visibility.
+- Improved source-language handling, Reply ownership/target checks and optional newest-comment ordering with a bounded visible-discussion fallback.
+- Extension **3.2.2** restores owned background focus and read-only reconnection without changing your foreground tab or replaying input.
+- Exact unavailable-content reaction errors are distinguished from uncertain sends and account restrictions.
+- STOP revokes active browser leases; management respects shared time/item budgets, provider failures and draft accounting. Autosave and polling races are corrected.
+- Shared conversational openings alone no longer classify unrelated comments as duplicates; source, language and real duplicate checks remain.
+- Updated compact session overview, group pagination and profile/session Activity presentation; existing English Upgrade and separate default Qwen download retained.
+
+## Retained from 6.9.0 · Always Live and group management
 
 - Application-owned Always Live brain: opening wakes the selected brain; STOP, rest and minimize keep it awake; full exit stops the owned local runtime. Tasks require readiness.
 - Correct provider/Reply failure handling: preserve completed primary work and prevent repeated Home/F5 recovery. One bounded inference-only CPU recovery after a confirmed exited local service; no replay of Facebook writes.
 - Read joined groups through the connected browser, filter the local inventory and select groups for the publishing list. Reviewed departures require explicit consent, frozen targets and uncertainty checks.
 - Approved SilverZ Glass interface, Core-driven session-logo readiness indicator and clearer group inventory/batch actions, with Vietnamese/English, Light/Dark and reduced-motion support.
-- English Upgrade installer, eight-stage prerequisite checks, separate default Qwen download and actual CPU inference verification retained. Extension remains **3.2.0**.
+- English Upgrade installer, eight-stage prerequisite checks, separate default Qwen download and actual CPU inference verification retained. Extension remains **3.2.2**.
 
 Online readiness reflects the last successful check, not continuous cloud availability. A startup/configuration check may use API tokens; healthy polling does not make repeated inference requests. Offline models stay resident while the application is open. A ready brain never starts Facebook work by itself.
 
@@ -27,7 +37,7 @@ Online readiness reflects the last successful check, not continuous cloud availa
 - Install missing WebView2 and required Visual C++ from official Microsoft sources after runtime-license consent, with publisher-signature checks and explicit restart handling.
 - Short temporary paths reduce dependency-install failures on long Windows user paths.
 - Offline setup requires native CPU startup and a real local model response, rather than file presence alone. Silent crashes retain diagnostic exit codes.
-- Updated SilverZ colors, restrained motion and About/contact presentation; extension remains **3.2.0**.
+- Updated SilverZ colors, restrained motion and About/contact presentation; extension remains **3.2.2**.
 
 ## Retained from 6.8.0 · Local operational experience
 
@@ -38,7 +48,7 @@ Online readiness reflects the last successful check, not continuous cloud availa
 - Improved draft correction, image/text semantic checks and short English-language recognition; short optional Reply sources are filtered before AI calls.
 - Reaction hover rechecks stable control coordinates. Prepared content, user speed settings and no-replay guards remain intact.
 - Correct Online fallback reporting: a handled Gemini error is not presented as terminal when the next configured provider succeeds.
-- English Upgrade installer, fresh Qwen default, retained settings/model selection and extension **3.2.0**.
+- English Upgrade installer, fresh Qwen default, retained settings/model selection and extension **3.2.2**.
 
 Local operational counters are not uploaded by the shared-knowledge sync. Existing knowledge assistance controls whether this memory is used. No hosted brain, automatic updater or model-weight training is included. Submitted counts are not proof of public visibility. All live Facebook/browser layouts still need supervised observation.
 
@@ -65,7 +75,7 @@ Browser/website behavior may vary by version, account, permissions and Facebook 
 
 ## Get started
 
-1. Download **SilverZAgents-6.9.0-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.9.0 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.9.0-preview.1).
+1. Download **SilverZAgents-6.10.0-preview.1-Setup.exe** and **SHA256SUMS.txt** from the [6.10.0 Preview 1 release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1).
 2. Verify the download and run the installer. Internet access is required for missing Python/dependencies and the selected Offline model. See [installation](docs/INSTALL.md).
 3. Enable the included extension in each browser profile you intend to use. All profiles on that PC can use the same installed `extension` folder.
 4. Open a supported Facebook tab in your existing signed-in profile, configure a small task, and start the session yourself.
@@ -85,7 +95,7 @@ There are no bundled accounts or API keys. Facebook browser sessions remain in t
 
 ## Preview status
 
-6.9.0 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
+6.10.0 Preview 1 is a **public preview**, not a production certification. Automated and simulated-browser tests have been run; complete validation on clean customer PCs and every real Facebook/browser combination is still pending. No claims of guaranteed reach, account safety, or uninterrupted compatibility are made.
 
 Core Python modules are compiled and selected resources are encrypted; browser extension code remains inspectable. Code protection is not a guarantee against reverse engineering. Internal payload signatures are not a Windows Authenticode certificate; Windows may display publisher/reputation warnings. Confirm the source and checksum according to your organization's installation policy.
 
