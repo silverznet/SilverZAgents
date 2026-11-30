@@ -1,5 +1,16 @@
 # Changelog
 
+## 6.10.0 Preview 1 — 2026-11-30 · Big Update · Workflow reliability
+
+- Comment and Reply finish on acknowledged Enter; submitted progress is recorded before optional work, without waiting for Facebook publication visibility.
+- Improved source-language handling, Reply ownership/target checks and optional newest-comment ordering with a bounded visible-discussion fallback.
+- Extension **3.2.2** restores owned background focus and read-only reconnection without changing your foreground tab or replaying input.
+- Exact unavailable-content reaction errors are distinguished from uncertain sends and account restrictions.
+- STOP revokes active browser leases; management respects shared time/item budgets, provider failures and draft accounting. Autosave and polling races are corrected.
+- Shared conversational openings alone no longer classify unrelated comments as duplicates; source, language and real duplicate checks remain.
+- Updated compact session overview, group pagination and profile/session Activity presentation; existing English Upgrade and separate default Qwen download retained.
+
+
 ## 6.9.0 Preview 1 — 2026-11-29 · Big Update · Always Live and joined groups
 
 - Application-owned Always Live brain: opening wakes the selected brain; STOP, rest and minimize keep it awake; full exit stops the owned local runtime. Tasks require readiness.
