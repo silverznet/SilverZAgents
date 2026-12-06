@@ -12,6 +12,10 @@ Provider availability, model capabilities, quotas and charges apply. Fallback do
 
 The necessary post/comment/image context is sent to the selected service. If optional inbox handling is enabled, necessary customer-message context may also be sent. [Privacy](PRIVACY.md)
 
+## Hybrid
+
+Local generation runs first. If an eligible local failure occurs and sufficient time remains, a configured Online provider may handle the same content request. This is a bounded fallback, not two models continually debating or training each other. Interaction generation shares a 60-second budget and at most two attempts per item; fallback cannot reset that budget. Online requests may consume tokens.
+
 ## Offline
 
 | Family | Available role |
