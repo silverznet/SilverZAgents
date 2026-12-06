@@ -8,7 +8,7 @@ Use explicit scope, content and limits for each session. The Agent operates thro
 
 Choose Home or Groups as independent interaction scopes. Configure reactions/comments and optionally Follow or Reply to other people's comments.
 
-Prepared text is used literally. Contextual AI reads available authored text and supported media/discussion evidence, matches the source language and validates the draft before input. Missing or ambiguous evidence can stop preparation; the Agent does not manufacture context to satisfy a count.
+Prepared text is used literally. Contextual AI reads available authored text and supported media/discussion evidence, matches the source language and validates the draft before input. Generation is bounded to two attempts and 60 seconds per item. Content that still fails is logged as skipped and never counted as submitted. Three consecutive content failures or exhausted content with no completed items stops repeated attempts. The Agent does not manufacture context to satisfy a count.
 
 Optional Reply has its own configured quantity. Own comments and changed/ambiguous targets are excluded by ownership/target checks. Visible comments are not assumed to be chronologically newest unless ordering is confirmed.
 
@@ -31,6 +31,14 @@ Select management-only or an available combined routine, assign the exact asset 
 Use explicitly connected profiles across the intended browsers. Each job retains its own connection, state, progress and limits. A profile can inherit global stop conditions or override supported parts.
 
 Settings are frozen when the job begins. Changes in the panel apply to future work rather than silently changing an active job. Use Activity's selected profile to inspect job details instead of relying only on a combined total.
+
+## Multiple functions in one profile
+
+The separate-tabs mode assigns each selected function an owned tab within the same connected profile. Functions can run concurrently without sharing a target editor. Profile/global time and item limits remain active; local inference admission is shared rather than duplicated without bounds.
+
+## Play, Pause, Resume & Stop
+
+Play starts an explicitly configured session. Pause requests a safe boundary and does not roll back an in-flight browser action. Resume is available after Pause is acknowledged; it preserves counts and session identity. Stop revokes authority and does not replay input. Wall-time limits continue during Pause.
 
 ## Limits, loops & rest
 
