@@ -10,6 +10,12 @@ SilverZAgents receives connection metadata needed to address a user-started job 
 
 Sign-in and actor selection remain in the user's browser. The application does not switch Facebook identities.
 
+## Activation data
+
+License activation/validation sends the license key, a hashed SMBIOS-derived device identifier, a public device key and signed challenge proof to the SilverZ license service hosted on Google Apps Script. Raw BIOS serial values and browser accounts are not part of that request. The non-exportable device private key remains in Windows CNG; signed lease state is protected locally with Windows DPAPI and stored in the application licensing Registry key.
+
+Activation requires Internet; successful validation grants up to three days of offline use within the license term. This licensing service is distinct from optional knowledge sharing. It is not a zero-network or zero-device-data mode.
+
 ## Data used for work
 
 | Category | Handling |
@@ -23,11 +29,11 @@ Sign-in and actor selection remain in the user's browser. The application does n
 
 Not all settings, history or logs are encrypted. Protect local files, the Windows account and backups. User-bound encryption does not protect against someone controlling that same Windows account.
 
-## Online & Offline
+## Online, Offline & Hybrid
 
 Online inference sends necessary context to the AI service configured by the user. Its policies, retention, fees and limits apply. Optional inbox/comment management may include necessary customer context in these requests.
 
-Offline inference uses the installed local model. Facebook/browser traffic and dependency/model downloads still require network access. Choosing Offline is not a claim of zero network use by the whole PC.
+Hybrid may send necessary context to configured Online providers when local generation falls back. Offline inference uses the installed local model. Facebook/browser traffic and dependency/model downloads still require network access. Choosing Offline is not a claim of zero network use by the whole PC.
 
 ## Optional management access
 
