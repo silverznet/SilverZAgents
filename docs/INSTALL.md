@@ -2,18 +2,18 @@
 
 [Documentation](README.md) / Installation
 
-**Current package:** [SilverZAgents 6.10.0 Preview 1](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1)  
+**Current package:** [SilverZAgents 6.11.0 Preview 1](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1)  
 **Platform:** Windows x64 · **Installer:** English graphical EXE, with command-line mode  
-**Included extension:** 3.2.2
+**Included extension:** 3.3.2
 
 ## Download the correct files
 
-Download **SilverZAgents-6.10.0-preview.1-Setup.exe** and **SHA256SUMS.txt** from the official release. The Windows ZIP is an alternative packaged distribution. GitHub's automatically generated Source code archives are documentation, not the application.
+Download **SilverZAgents-6.11.0-preview.1-Setup.exe** and **SHA256SUMS.txt** from the official release. The Windows ZIP is an alternative packaged distribution. GitHub's automatically generated Source code archives are documentation, not the application.
 
 Verify the EXE in PowerShell:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.10.0-preview.1-Setup.exe
+Get-FileHash -Algorithm SHA256 .\SilverZAgents-6.11.0-preview.1-Setup.exe
 ```
 
 Compare the complete value with SHA256SUMS.txt. Internal payload signatures are separate from Windows Authenticode; publisher/reputation warnings may remain. Check the source and checksum rather than disabling system protections.
@@ -35,6 +35,12 @@ Compatible components and verified downloads are reused. Missing components are 
 
 The compiled application requires **CPython 3.14.10 or a compatible newer 3.14 patch, x64, with pip and Tk**. Python 3.15/3.13, debug and free-threaded builds do not satisfy this native ABI. Setup may install a private compatible runtime while leaving your existing Python untouched.
 
+## License required
+
+Obtain a SilverZ license key before installing or upgrading. The protected client opens an activation screen before the main application. One license is bound to one PC, using a hashed SMBIOS identifier and a Windows non-exportable device key (TPM where supported, software provider fallback). Activation may require Windows administrator approval to initialize the machine-wide store.
+
+Plans: Monthly, Yearly, Lifetime and Giveaway (six months). Initial activation requires Internet. A signed local lease allows up to three days offline after successful validation, within the license term. Expired/revoked or invalid-device licenses cannot open the main app. Registry storage alone does not create an entitlement. Contact [hello@silverz.net](mailto:hello@silverz.net) for activation support.
+
 ## New installation
 
 1. Run the EXE and select a dedicated writable folder, for example `D:\Program Files\SilverZAgentsClient`.
@@ -42,7 +48,7 @@ The compiled application requires **CPython 3.14.10 or a compatible newer 3.14 p
 3. Select the Offline model. Fresh installation defaults to **Qwen3 4B**.
 4. Allow time and disk space for separate dependency/model downloads.
 5. Wait for successful completion. Model files existing on disk are not enough: Offline setup must also pass CPU startup and inference.
-6. Enable the extension in each intended browser profile, then follow [Quick start](GETTING-STARTED.md).
+6. Launch and activate using your license key, then enable the extension in each intended browser profile, then follow [Quick start](GETTING-STARTED.md).
 
 Setup is an online bootstrap installer, not an offline bundle of every dependency and model. Do not install into a browser profile directory or the developer source master.
 
@@ -52,7 +58,7 @@ Stop jobs and **exit the app fully**. Select the existing installation folder. S
 
 The default **Keep current model · verify / repair files** choice retains the selected family, reuses verified files and repairs missing downloads. An explicit different model choice changes selection. Settings and application data are retained; back up important data locally first.
 
-After completion, **Reload extension 3.2.2 in every participating browser profile**. Begin with a small supervised session. Updates are manual; this preview does not auto-update from GitHub.
+After completion, **Reload extension 3.3.2 in every participating browser profile**. Begin with a small supervised session. Updates are manual; this preview does not auto-update from GitHub.
 
 ## Offline model choices
 
@@ -71,14 +77,14 @@ Keep Internet connected and allow several GB for model/dependency storage. Model
 Inspect without installing:
 
 ```cmd
-SilverZAgents-6.10.0-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
-SilverZAgents-6.10.0-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.11.0-preview.1-Setup.exe --validate --dir "D:\Program Files\SilverZAgentsClient"
+SilverZAgents-6.11.0-preview.1-Setup.exe --diagnose --dir "D:\Program Files\SilverZAgentsClient"
 ```
 
 After reviewing the [Python license](https://docs.python.org/3/license.html) and [Microsoft runtime terms](https://visualstudio.microsoft.com/license-terms/), explicitly accept required-runtime terms if needed:
 
 ```cmd
-start /wait "" SilverZAgents-6.10.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model auto --accept-python-license --accept-vc-license --no-shortcut --log "D:\SilverZAgents-setup.log"
+start /wait "" SilverZAgents-6.11.0-preview.1-Setup.exe --quiet --dir "D:\Program Files\SilverZAgentsClient" --model auto --accept-python-license --accept-vc-license --no-shortcut --log "D:\SilverZAgents-setup.log"
 echo Exit code: %ERRORLEVEL%
 ```
 
