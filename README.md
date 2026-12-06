@@ -2,14 +2,16 @@
 <h1 align="center">SilverZAgents</h1>
 <p align="center"><strong>Your daily Facebook workflows. One supervised workspace.</strong></p>
 <p align="center">Windows x64 · Online & on-device AI · English / Vietnamese</p>
-<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/download/v6.10.0-preview.1/SilverZAgents-6.10.0-preview.1-Setup.exe"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.md">Documentation</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
+<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/download/v6.11.0-preview.1/SilverZAgents-6.11.0-preview.1-Setup.exe"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.md">Documentation</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
 
 ---
 
 SilverZAgents is a Windows desktop assistant for repeatable Facebook work: reactions, contextual comments, optional replies, group publishing and assigned Page/Profile management. Configure the work, connect browsers you already use, and follow each session from one panel.
 
-**Current release: [6.10.0 Preview 1 · Big Update](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1)**  
-Includes extension **3.2.2**. Updates are installed manually using the English **Upgrade** installer.
+**Current release: [6.11.0 Preview 1 · Big Update](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1)**  
+**Activation required before opening the application: one license per PC.** Monthly, Yearly, Lifetime and six-month Giveaway plans; up to three days offline after successful validation. Contact [SilverZ](mailto:hello@silverz.net) for a key before upgrading.
+
+Includes extension **3.3.2**. Updates are installed manually using the English **Upgrade** installer.
 
 <table>
 <tr><th>Light workspace</th><th>Dark workspace</th></tr>
@@ -37,7 +39,8 @@ The browser keeps your existing sign-in. SilverZAgents does not import browser p
 
 ## Start in four steps
 
-1. **Install.** Download the [Setup EXE](https://github.com/silverznet/SilverZAgents/releases/download/v6.10.0-preview.1/SilverZAgents-6.10.0-preview.1-Setup.exe) and verify it against SHA256SUMS.txt from the [release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1).
+1. **Install & activate.** Download the [Setup EXE](https://github.com/silverznet/SilverZAgents/releases/download/v6.11.0-preview.1/SilverZAgents-6.11.0-preview.1-Setup.exe) and verify it against SHA256SUMS.txt from the [release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1).
+   On first launch, activate with your SilverZ license key. Activation may request Windows administrator approval for the machine-bound license store.
 2. **Connect.** Load the installed `extension` folder in each intended browser profile, then open the Facebook tab you want to use.
 3. **Choose the brain.** Configure your own Online API keys, or install/select an Offline model. Fresh setup defaults to a separate Qwen download.
 4. **Run a small session.** Choose a workflow and limit, wait for readiness, then start it yourself. Review Activity as it runs.
@@ -49,21 +52,22 @@ The browser keeps your existing sign-in. SilverZAgents does not import browser p
 | Option | Use |
 | --- | --- |
 | **Online** | User-configured Gemini, DeepSeek, Grok or OpenAI; fallback uses configured providers |
+| **Hybrid** | Local-first generation with configured Online fallback under a shared deadline |
 | **Offline** | On-device Qwen, DeepSeek Distill or the available vision option after separate installation |
 | **Prepared content** | Use your supplied text/images without AI content generation |
 
 The selected brain wakes when the application opens. Readiness does not start Facebook work automatically. Local speed depends on the model, hardware and concurrent jobs; Online services have their own fees and limits. [Models & hardware](docs/MODELS.md)
 
-## What's new in 6.10
+## What's new in 6.11
 
-- Enter-acknowledged Comment/Reply completion without waiting for publication visibility.
-- Better source-language and Reply target/ownership handling.
-- Background focus lifecycle and bounded read-only reconnection in extension 3.2.2.
-- Stronger STOP, management budgets, autosave and provider-failure handling.
-- Corrected false duplicate detection from shared conversational openings.
-- Refined overview, group pagination and per-profile/session Activity.
+- Refreshed compact Light/Dark interface, hardware gauges and per-profile session visibility.
+- Play / Pause / Resume / Stop controls; paused jobs retain progress while time limits continue.
+- Concurrent workflow tabs within a profile, with independent owned jobs and shared limits.
+- Hybrid local-first generation and bounded Online fallback; at most two drafting attempts within one 60-second content budget.
+- Stronger language, context and exact Reply-target handling, without replaying uncertain sends.
+- Protected client startup activation, signed machine-bound leases and a three-day offline grace period.
 
-[Changelog](CHANGELOG.md) · [Release notes and downloads](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1)
+[Changelog](CHANGELOG.md) · [Release notes and downloads](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1)
 
 ## Documentation & help
 
@@ -82,7 +86,7 @@ The selected brain wakes when the application opens. Readiness does not start Fa
 
 This is the official **distribution and documentation** repository. The application is proprietary; its source master is not published here. GitHub's automatic **Source code** archives contain repository documentation, not the Windows application.
 
-6.10.0 Preview 1 passed automated regression, compiled/installed UI, isolated Qwen CPU installation and Upgrade checks. Browser tests used simulated Facebook pages. Real layouts and customer hardware still need supervised observation; inbox delivery is not verified on every Messenger/Business Suite layout. A submitted count does not prove publication or group approval.
+6.11.0 Preview 1 is verified with automated regression, compiled UI, isolated Qwen CPU installation and Upgrade checks. Browser tests used simulated Facebook pages. Real layouts and customer hardware still need supervised observation; inbox delivery is not verified on every Messenger/Business Suite layout. A submitted count does not prove publication or group approval.
 
 Compiled modules and encrypted resources provide code protection, not an absolute defense against reverse engineering. Internal integrity signatures are not Windows Authenticode; Windows reputation/publisher warnings may remain. No automatic client updater, hosted brain or model-weight training service is included.
 
