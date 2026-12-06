@@ -1,12 +1,12 @@
 # Changelog
 
-User-facing release history. Start with the [current preview](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1) or the [documentation](docs/README.md). Historical entries do not mean older installers remain available for download.
+User-facing release history. Start with the [current preview](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1) or the [documentation](docs/README.md). Historical entries do not mean older installers remain available for download.
 
-## 6.10.0 Preview 1 — 2026-11-30 · Big Update · Workflow reliability
+## 6.11.0 Preview 1 — 2026-11-30 · Big Update · Workflow reliability
 
 - Comment and Reply finish on acknowledged Enter; submitted progress is recorded before optional work, without waiting for Facebook publication visibility.
 - Improved source-language handling, Reply ownership/target checks and optional newest-comment ordering with a bounded visible-discussion fallback.
-- Extension **3.2.2** restores owned background focus and read-only reconnection without changing your foreground tab or replaying input.
+- Extension **3.3.2** restores owned background focus and read-only reconnection without changing your foreground tab or replaying input.
 - Exact unavailable-content reaction errors are distinguished from uncertain sends and account restrictions.
 - STOP revokes active browser leases; management respects shared time/item budgets, provider failures and draft accounting. Autosave and polling races are corrected.
 - Shared conversational openings alone no longer classify unrelated comments as duplicates; source, language and real duplicate checks remain.
@@ -163,4 +163,16 @@ First public GitHub distribution preview; extension **3.0.3**.
 - Public documentation, installation instructions and download checksums.
 
 ### Known limits
-Public preview: clean-PC installation and all real Facebook/browser combinations are not fully certified. No automatic client updates, hosted knowledge service or commercial license activation. No Windows Authenticode certificate. Prepared/AI submission counts do not guarantee publication or group approval.
+Public preview: clean-PC installation and all real Facebook/browser combinations are not fully certified. No automatic client updates, hosted knowledge service or commercial license activation. No Windows Authenticode certificate. Prepared/AI submission counts do not guarantee publication or group approval.## 6.11.0 Preview 1 — 2026-12-06 · Big Update
+
+- Compact refreshed Light/Dark workspace, hardware gauges, per-profile progress and Play / Pause / Resume / Stop. Pause retains counts; wall-time limits continue.
+- Multiple functions can use distinct owned tabs within a connected profile; browser profiles remain user-owned.
+- Hybrid local-first generation with configured Online fallback under one shared deadline.
+- Interaction content uses at most two attempts and 60 seconds per item. Invalid content is logged as skipped, never counted as a send; repeated failures remain bounded.
+- Reply reactions may recover only after reacquiring the same comment. Enter acknowledgement remains Done; uncertain input is never automatically replayed.
+- Client startup now requires activation. One license per PC: Monthly, Yearly, Lifetime or six-month Giveaway; signed offline lease lasts up to three days after validation.
+- Extension **3.3.2**, English Install / Upgrade and separate default Qwen download. Existing local settings and application data are preserved.
+
+**Upgrade notice:** obtain a license key before installing. Hardware-specific TPM/UAC activation and every real Facebook layout are not universally certified. Payload integrity signatures are separate from Windows Authenticode. This release does not add automatic updates, model-weight training or a hosted shared-knowledge service.
+
+
