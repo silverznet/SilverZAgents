@@ -2,9 +2,9 @@
 
 [Documentation](README.md) / Management
 
-**Current preview:** 6.10.0 Preview 1 · **Bundled extension:** 3.2.2
+**Current preview:** 6.11.0 Preview 2 · **Bundled extension:** 3.3.3
 
-Management is a distinct, explicitly assigned workflow. It can inspect relevant notifications, handle comments on assigned posts and optionally process supported inbox threads. It does not switch Facebook identities or take ownership of browser profiles.
+Management requires a valid paid-module license and is a distinct, explicitly assigned workflow. It can inspect relevant notifications, handle comments on assigned posts and optionally process supported inbox threads. It does not switch Facebook identities or take ownership of browser profiles.
 
 ## Set up the assignment
 
@@ -15,7 +15,7 @@ Management is a distinct, explicitly assigned workflow. It can inspect relevant 
 5. Begin with **draft** delivery and a small time/item cap.
 6. Provide approved business information and optional post URLs to monitor.
 
-Do not assign the same asset to simultaneous jobs. Management-only disables unrelated interaction work; combined routines use bounded phases and retain global stop/deadline checks.
+Do not assign the same asset to simultaneous jobs. Management-only disables unrelated interaction work. Multi-function orchestration can use separate owned tabs and retains global stop/deadline checks.
 
 ## Delivery policies
 
@@ -55,3 +55,4 @@ Management totals include processed inspections, saved drafts and acknowledged s
 Sensitive drafts/cache records use Windows user-bound protection where implemented. Protect the Windows account and local backups. Review uncertain outcomes in the app and on Facebook before any manual resend.
 
 [Privacy](PRIVACY.md) · [Workflows](WORKFLOWS.md) · [Troubleshooting](TROUBLESHOOTING.md)
+

@@ -1,56 +1,42 @@
-# Data & privacy
+# Data and privacy
 
-[Documentation](README.md) / Privacy
+## Browser sign-in stays in the browser
 
-This page describes the current public preview. It does not promise that Windows, browsers or external AI providers send no telemetry.
+SilverZAgents works with tabs in browser profiles you have already signed into. It does not import browser profile files, cookies, passwords or Facebook accounts.
 
-## Browser-owned identity
+The extension reports task-tab connection metadata and performs configured worker operations. Enable it only in intended profiles. Connection readiness does not authorize new tasks or start work automatically.
 
-SilverZAgents receives connection metadata needed to address a user-started job in the intended browser/tab. It does not import/export browser profiles, cookies, passwords or Facebook accounts, or scan browser history/account databases.
+## Task processing
 
-Sign-in and actor selection remain in the user's browser. The application does not switch Facebook identities.
+To operate, the worker reads current task context such as visible post text, selected comments and supported image/video frames. Online mode sends selected task context to the API provider you configure. Hybrid may use a configured capable Online provider for images or technical fallback.
 
-## Activation data
+Offline inference runs locally using installed model/runtime files. Initial installation, model downloads, configured API requests, license validation and optional root sync still require network access where applicable.
 
-License activation/validation sends the license key, a hashed SMBIOS-derived device identifier, a public device key and signed challenge proof to the SilverZ license service hosted on Google Apps Script. Raw BIOS serial values and browser accounts are not part of that request. The non-exportable device private key remains in Windows CNG; signed lease state is protected locally with Windows DPAPI and stored in the application licensing Registry key.
+## Local records
 
-Activation requires Internet; successful validation grants up to three days of offline use within the license term. This licensing service is distinct from optional knowledge sharing. It is not a zero-network or zero-device-data mode.
+The application stores its settings, workflow history and diagnostics locally. AI-written interaction comments/replies can be saved in a separate local knowledge store and retrieved as writing examples. That store does not add raw source posts, images or browser/account identifiers.
 
-## Data used for work
+Generated text itself may contain personal details. Logs and private management/task stores may contain task content depending on the workflow; do not treat exported reports as anonymous without reviewing them.
 
-| Category | Handling |
-| --- | --- |
-| Configuration and prepared content | Supplied by the user and stored/used locally for configured tasks |
-| Selected post/comment/image context | Read as needed for the active workflow; may be sent to the selected Online AI provider |
-| Task reservations, history and logs | Local workflow/diagnostic state; may contain task context |
-| API keys and sensitive management records | Windows user-bound protection where implemented |
-| Approved business knowledge | Explicitly supplied reusable facts/FAQ |
-| Operational counters | Fixed anonymous categories/counts, separate from customer conversations |
+Reset settings/clear application cache are maintenance operations, not a promise to erase task history, knowledge, models or browser data.
 
-Not all settings, history or logs are encrypted. Protect local files, the Windows account and backups. User-bound encryption does not protect against someone controlling that same Windows account.
+## Optional knowledge sharing
 
-## Online, Offline & Hybrid
+Generated-text sharing is separate from aggregate statistics and **off by default**. It requires an explicitly configured root endpoint, pinned public key and connection token. There is no hosted root service included.
 
-Online inference sends necessary context to the AI service configured by the user. Its policies, retention, fees and limits apply. Optional inbox/comment management may include necessary customer context in these requests.
+When enabled, past saved and new generated outputs may sync while idle. Outbound copies mask common emails, telephone numbers, links and key patterns. Redaction cannot guarantee removal of all names or sensitive prose. Root imports use signed pages; delivery receipts avoid repeated uploads.
 
-Hybrid may send necessary context to configured Online providers when local generation falls back. Offline inference uses the installed local model. Facebook/browser traffic and dependency/model downloads still require network access. Choosing Offline is not a claim of zero network use by the whole PC.
+Turning sharing off stops subsequent uploads but does not delete data already received by a server. A future server operator needs its own retention/deletion policy. Private Messenger/CSKH stores are not silently exported through public-comment sharing.
 
-## Optional management access
+## Credentials and licensing
 
-Inbox is off by default and requires an explicit asset/connection/URL assignment. Access is limited to the active pinned job and revoked on pause, stop or end.
+Provider keys and the root connection token use the application's protected local credential storage. Do not include keys or complete licenses in public issues.
 
-Unsupported actor/thread/direction layouts block sends. Sensitive management drafts, uncertain-send text and cache use Windows DPAPI locally where implemented; event identifiers are hashed. Necessary drafts remain available for review separately from the activity log.
+The app opens without activation. Free single-profile interaction does not require a license. Paid modules use machine-bound license activation/validation and signed cached leases; this is separate from Facebook sign-in. Monthly, Yearly, Lifetime and six-month Giveaway options are available. An offline lease can allow up to three days after successful validation, within the license term.
 
-## Knowledge sharing & learning
+## Distribution
 
-Shared knowledge is optional and disabled by default. Deliberately configured synchronization exchanges allowed guidance/aggregate workflow data; no hosted endpoint is included in this preview.
+The public repository contains documents and protected application packages, not the source master or customer data. Compiled modules/resource encryption do not provide absolute resistance to reverse engineering. Internal integrity signatures do not replace Windows Authenticode.
 
-Customer conversations are not pooled into that system. Anonymous operational counters remain excluded from upload batches. These mechanisms are not model-weight training or automatic Internet knowledge collection.
+[Security reporting](../SECURITY.md) · [Support](../SUPPORT.md)
 
-## Reset, cache & reporting
-
-User-invoked reset/cache operations affect application-owned files. They do not remove browser sign-ins, content folders, models or task history/memory. Reset removes task/connection settings and UI preferences; cache cleanup preserves settings.
-
-Review diagnostics before sharing. Never post credentials, browser exports, raw task databases, full logs or unredacted private content in GitHub issues.
-
-[Private support arrangements](../SUPPORT.md) · [Security reports](../SECURITY.md) · [Management](MANAGEMENT.md)

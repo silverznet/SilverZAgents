@@ -1,54 +1,45 @@
 # Your first session
 
-[Documentation](README.md) / Quick start
+## 1. Open and connect
 
-This guide assumes SilverZAgents is installed. If it is not, follow [Installation](INSTALL.md) first. Start with a small supervised task before increasing concurrency or session length.
+Install the [current version](INSTALL.md), enable extension **3.3.3** in the intended browser profile, and open its Facebook tab. Keep your sign-in in the browser; do not export cookies or credentials.
 
-Activate the protected app with your SilverZ key first. One license is bound to one PC; initial activation needs Internet and may request administrator approval. [Activation and Upgrade details](INSTALL.md#license-required)
+Open SilverZAgents. Activation is not required to open it or use single-profile **Interaction only**. The brain wakes on application startup; readiness does not run Facebook tasks automatically.
 
-## 1. Connect the browser you already use
+## 2. Choose content
 
-Open Chrome, Edge, Brave or Cốc Cốc in the profile where you normally work. Keep the Facebook sign-in in that browser.
+- **Offline:** select an installed supported model.
+- **Online:** enter your own provider API keys and choose a model.
+- **Hybrid:** configure Local plus an available Online provider.
+- **Prepared:** supply your own text and rotation options.
 
-Open its extension management page and load the installed application's `extension` folder as an unpacked extension. All intended profiles on the PC can use that same folder. Check version **3.3.2**; Reload after updating an existing installation.
+Interface language controls the panel/extension. Contextual writing follows the selected post/comment language; unclear language falls back to Vietnamese. Model output can still be inaccurate.
 
-Open the intended Facebook tab. The extension supplies connection metadata so the panel can address the right browser/profile. Creating a new browser profile, copying cookies or providing a Facebook token is not required.
+## 3. Set a small limit
 
-## 2. Prepare the brain
+Choose **Interaction only**, the intended browser/profile, and Home or Groups scope. Begin with a small post limit and one cycle. Reply and Follow are optional.
 
-Choose **Online** and enter your own provider/model settings, **Offline** and select an installed model, or **Hybrid** for local-first generation with configured Online fallback. Follow [Models](MODELS.md) if readiness is unavailable.
+A post is counted from its submitted main interaction; Reply has its own counters. Failed items are reported separately. A submitted Enter action is not confirmation of publication, delivery or group approval.
 
-The selected brain wakes when the app opens. Work still starts only when you explicitly press Run. Prepared content avoids an AI generation call, but the current application still requires brain readiness before starting a job.
+## 4. Run and observe
 
-## 3. Configure one clear task
+Wait for connection/model readiness, then press **Play**. Watch Activity for the selected profile, model, timings and results.
 
-For a first interaction test:
+- **Pause:** requests a safe pause; some in-flight work may finish.
+- **Resume:** continues only after Pause has been acknowledged.
+- **Stop:** cancels further work; it cannot retract an input already sent.
 
-- Choose one connected profile.
-- Select Home or Groups as the interaction scope.
-- Choose reactions/comments and leave optional actions off until the basic flow is verified.
-- Use a short time limit or a small item limit, with one run rather than a loop.
-- Choose prepared content or contextual AI.
+The worker targets owned background tabs. Do not close/navigate its task tab during work. Other tabs remain available; live reliability still depends on browser/Facebook behavior.
 
-Prepared text is used literally. AI-generated text follows the authored source language; changing the interface language does not change the required reply language.
+## 5. Understand local memory
 
-## 4. Start and observe
+With local knowledge enabled, AI-written Comment/Reply is saved when composed and related snippets can assist later requests. This is not model training or response approval.
 
-Start the session and open **Activity**. Check the selected connection, current phase, model and per-job counts. The cursor indicator belongs to the Agent's working tab; it is not a second operating-system mouse.
+Text sharing is **off by default**, separate from aggregate statistics. No root server is included; without connection settings, memory remains local. [Details](OPERATIONS.md)
 
-A Comment or Reply is recorded as submitted when Enter is acknowledged. The Agent does not wait for public visibility, and a counter is not proof of publication or approval.
+## 6. Use paid workflows when needed
 
-If identity, destination, a user draft or a send result becomes uncertain, inspect the affected tab. Do not force the same send repeatedly.
+Group publishing, Page/Profile management, group-management tools, multi-function and multi-profile/browser operation require a valid license. Configure the exact targets, input folders and limits before starting them.
 
-## 5. Pause, stop or exit
+[Workflow guide](WORKFLOWS.md) · [Models](MODELS.md) · [Support](../SUPPORT.md)
 
-**Pause** holds new work at a safe boundary; an in-flight action may finish first. Wait for the paused state before **Resume**. Counts and session identity are retained; time limits still run. **Stop** remains available while pausing or paused.
-
-
-**STOP** ends the current work and revokes its active browser lease. It does not unload the application-owned Offline brain.
-
-The window's **X** minimizes the application. Use **Settings → Exit application** for a full exit and shutdown of the owned local runtime.
-
-## Next
-
-[Workflows & limits](WORKFLOWS.md) · [Page/Profile management](MANAGEMENT.md) · [Troubleshooting](TROUBLESHOOTING.md)

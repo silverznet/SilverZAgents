@@ -1,30 +1,20 @@
 # SilverZAgents documentation
 
-**6.10.0 Preview 1** · Windows x64 · Extension **3.2.2**
+Current distribution: **6.11.0 Preview 2** · Windows x64 · extension **3.3.3**.
 
-Start with the guide that matches what you want to do. These pages describe the current public preview, not a hosted service or an open-source SDK.
+Single-profile **Interaction only** is free. Opening the app does not require activation; paid workflows and multi-profile/browser orchestration require a valid license.
 
-## Get started
+| Start here | Guide |
+| --- | --- |
+| Install, repair or upgrade | [Installation](INSTALL.md) |
+| Run your first small session | [Quick start](GETTING-STARTED.md) |
+| Choose tasks, limits and concurrency | [Workflows](WORKFLOWS.md) |
+| Configure Local / Online / Hybrid | [Models and hardware](MODELS.md) |
+| Configure an assigned Page/Profile | [Management](MANAGEMENT.md) |
+| Understand generated-text memory and sharing | [Local knowledge](OPERATIONS.md) |
+| Understand data handling | [Privacy](PRIVACY.md) |
+| Resolve an unavailable or stopped job | [Troubleshooting](TROUBLESHOOTING.md) |
+| Tiếng Việt | [Hướng dẫn tiếng Việt](README.vi.md) |
 
-1. [Install or upgrade](INSTALL.md) — prerequisites, model download, English setup and command-line installation.
-2. [Run your first session](GETTING-STARTED.md) — connect an existing browser profile, select work and follow Activity.
-3. [Choose your AI model](MODELS.md) — Online providers, Offline models and hardware considerations.
+[Downloads](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2) · [Changelog](../CHANGELOG.md) · [Support](../SUPPORT.md)
 
-## Configure work
-
-- [Workflows & run control](WORKFLOWS.md): reactions, comments, optional Reply/Follow, groups and independent limits.
-- [Page / Profile management](MANAGEMENT.md): assigned assets, notifications, comments and opt-in inbox.
-- [Local operational experience](OPERATIONS.md): reviewed guidance, local knowledge and what is not training.
-
-## Find help
-
-- [Troubleshooting](TROUBLESHOOTING.md)
-- [Support & diagnostic reports](../SUPPORT.md)
-- [Security reports](../SECURITY.md)
-- [Data and privacy](PRIVACY.md)
-
-## Product information
-
-[Latest preview](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1) · [Changelog](../CHANGELOG.md) · [Tiếng Việt](README.vi.md) · [License](../LICENSE.txt) · [Website](https://silverz.net)
-
-[Back to SilverZAgents](../README.md)

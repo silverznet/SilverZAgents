@@ -1,63 +1,51 @@
-# Workflows & run control
+# Workflows and limits
 
-[Documentation](README.md) / Workflows
+## Free interaction · one profile
 
-Use explicit scope, content and limits for each session. The Agent operates through the browser extension on existing signed-in tabs; it does not need a Facebook API token or exported cookies.
+Select **Interaction only** and the intended Home or Groups scope. The worker reads current post text, available media context and relevant comments; AI generates one response. Prepared content can be used instead.
 
-## Interaction
+Configure reactions, Comment, optional Reply/Follow, content preferences and cycle limits. Reply targets other people's comments, not the signed-in account's own comment. Random Reply samples posts according to configuration; it does not require a reply on every post.
 
-Choose Home or Groups as independent interaction scopes. Configure reactions/comments and optionally Follow or Reply to other people's comments.
+An acknowledged Enter means Done for Comment/Reply; the worker does not wait to prove publication. Exact tab/post/editor targeting, protection of user drafts, Stop and no-replay of uncertain input remain.
 
-Prepared text is used literally. Contextual AI reads available authored text and supported media/discussion evidence, matches the source language and validates the draft before input. Generation is bounded to two attempts and 60 seconds per item. Content that still fails is logged as skipped and never counted as submitted. Three consecutive content failures or exhausted content with no completed items stops repeated attempts. The Agent does not manufacture context to satisfy a count.
+Unreadable context, unavailable controls, restrictions and technical failures may skip an item. Failed items are counted separately, not as submitted posts. Layouts and inference are not guaranteed on every live page.
 
-Optional Reply has its own configured quantity. Own comments and changed/ambiguous targets are excluded by ownership/target checks. Visible comments are not assumed to be chronologically newest unless ordering is confirmed.
+## Group publishing · licensed
 
-## Group publishing
+Provide the explicit target group list, content source and limits. Text can come from supplied .txt files; images from the selected folder. Supported choices include text, images/multiple images, text + images, URLs and configured Facebook Share flows.
 
-Supply the group list, content source, image folder where applicable and posts-per-group count. Supported modes include status, images, multiple images, combined text/images, URLs and supported Share flows.
+Choose posts per group, order/repetition and scheduling. The task should use your configured material and targets; it does not authorize publishing to arbitrary groups.
 
-Review destinations and prepared content before starting. Submission is not proof of publication or group-admin approval. Private groups, changed dialogs and unsupported Share layouts may need manual handling.
+Group-management tools can list joined groups, search by keyword/member criteria and handle configured join/leave selections. Review selected targets before consequential membership actions. Listing restricted groups is a separate local diagnostic feature, not a live membership tool.
 
-Joined-group inventory supports local filtering and selecting publishing targets. Leaving groups is a distinct reviewed action: inspect the selected list and consent before a batch. Keyword discovery and automatic group joining are not part of this release.
+## Page/Profile management · licensed
 
-## Page / Profile management
+Assign the correct Page/Profile and relevant Business Suite destination to the connected account. Configure whether to inspect notifications, handle post comments and check messages.
 
-Select management-only or an available combined routine, assign the exact asset to each connection and choose inspect/draft/auto handling. Inbox is a separate default-off choice.
+Comment handling can react and reply to other people's comments. Optional messaging uses configured business context/FAQ and the current conversation. Keep that data accurate; ambiguous or unavailable conversations can require manual handling.
 
-[Management guide](MANAGEMENT.md) explains identity, knowledge, delivery and Done behavior.
+Management context/private caches are separate from generated public-comment sharing. Messenger and Business Suite layouts can differ; live inbox behavior is not certified for every layout.
 
-## Multiple profiles
+## Multi-function and multiple profiles · licensed
 
-Use explicitly connected profiles across the intended browsers. Each job retains its own connection, state, progress and limits. A profile can inherit global stop conditions or override supported parts.
+Selected functions may use separate owned tabs within a connected profile. Connected profiles/browsers can operate concurrently. Do not treat one shared active tab as several independent jobs.
 
-Settings are frozen when the job begins. Changes in the panel apply to future work rather than silently changing an active job. Use Activity's selected profile to inspect job details instead of relying only on a combined total.
+Each profile can inherit Global cycle/stop settings or override supported values. The effective limits are frozen when its job begins; subsequent settings edits apply to later work. Global and individual progress are distinct. Hardware and one Local model's queue can limit throughput.
 
-## Multiple functions in one profile
+## Session controls
 
-The separate-tabs mode assigns each selected function an owned tab within the same connected profile. Functions can run concurrently without sharing a target editor. Profile/global time and item limits remain active; local inference admission is shared rather than duplicated without bounds.
+- **Play:** start a configured session when connection and brain are ready.
+- **Pause:** request a pause at a safe boundary; in-flight work may finish.
+- **Resume:** continue after a confirmed pause.
+- **Stop:** cancel further work; it cannot undo a submitted input.
 
-## Play, Pause, Resume & Stop
+Minutes/items, one run/loops, refresh cycles and scheduled breaks bound the job. Paused wall time still counts toward time limits. A ready brain does not start social work on its own.
 
-Play starts an explicitly configured session. Pause requests a safe boundary and does not roll back an in-flight browser action. Resume is available after Pause is acknowledged; it preserves counts and session identity. Stop revokes authority and does not replay input. Wall-time limits continue during Pause.
+## Monitoring
 
-## Limits, loops & rest
+Activity reports submitted posts/replies and failures, per-profile progress, selected model and timings. Unknown totals/readings must remain unknown rather than fabricated completion.
 
-Choose one run or repeated cycles, then define time or item limits and any scheduled breaks. Global session limits remain active across composed phases. Error/guard handling takes priority; time limits take priority over a simultaneous item cap.
+Restricted group history uses recorded UI notices and retained task URLs. **Clear list**, while idle, removes recorded group URLs only. It preserves failure counters/receipts/logs and does not leave or unblock a group.
 
-An incomplete or blocked action is not converted into a successful interaction. Management totals can include inspected events and saved drafts as well as submissions; review their separate Activity outcomes.
+[Quick start](GETTING-STARTED.md) · [Management details](MANAGEMENT.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
-Refresh/navigation happens only within the configured owned workflow. Provider outages, account restrictions, uncertain sends and user drafts must not be treated as reasons to blindly Home/F5 and replay input.
-
-## What “done” means
-
-| State | Interpretation |
-| --- | --- |
-| Prepared / draft | Text is available; it has not been sent |
-| Submitted Comment/Reply | Enter was acknowledged; no publication polling |
-| Uncertain | Delivery is unknown; inspect manually before considering another send |
-| Management Done | The supported UI workflow verified completion of visible work |
-| STOP / blocked | No authority to continue content actions |
-
-The cursor decoration lives in the working tab. The extension releases its working debug/overlay state on rest/end while retaining connection readiness for a new explicit session. Background tests cover Chrome/Edge synthetic pages, not every minimized-browser or gaming-load condition.
-
-[Quick start](GETTING-STARTED.md) · [Troubleshooting](TROUBLESHOOTING.md)

@@ -1,47 +1,35 @@
-# Models & hardware
+# Models and hardware
 
-[Documentation](README.md) / AI configuration
+## Choose a mode
 
-SilverZAgents supports user-configured Online AI and separately installed Offline models. Prepared content is another content source; it does not turn a text model into a vision model.
-
-## Online
-
-Configure your own keys and select the starting provider/model. The configured fallback order is **Gemini → DeepSeek → Grok → OpenAI**; only configured providers participate. Gemini supports multiple user-supplied keys.
-
-Provider availability, model capabilities, quotas and charges apply. Fallback does not bypass limits. Do not post keys in screenshots, issues or shared diagnostic files.
-
-The necessary post/comment/image context is sent to the selected service. If optional inbox handling is enabled, necessary customer-message context may also be sent. [Privacy](PRIVACY.md)
-
-## Hybrid
-
-Local generation runs first. If an eligible local failure occurs and sufficient time remains, a configured Online provider may handle the same content request. This is a bounded fallback, not two models continually debating or training each other. Interaction generation shares a 60-second budget and at most two attempts per item; fallback cannot reset that budget. Online requests may consume tokens.
-
-## Offline
-
-| Family | Available role |
+| Mode | Behavior |
 | --- | --- |
-| Qwen3 4B | Default local text model for fresh setup |
-| DeepSeek R1 Distill Qwen 1.5B | Alternative local text model |
-| Gemma 3 4B + projector | Available local image/text option |
+| Offline | A supported installed model generates on this PC. No forced cloud fallback. |
+| Online | Your configured API provider generates content; configured providers may supply technical fallback. |
+| Hybrid | Local handles text. A configured capable Online provider handles images; technical fallback depends on available configuration. |
+| Prepared content | Supplied content is used verbatim without AI content generation. |
 
-Weights and runtimes are separate multi-GB downloads where applicable. Install from Setup or the Offline model panel and wait for readiness. Text-only models cannot independently read images; the workflow must use supported visual input or reliable text/discussion context.
+Online integrations include Gemini, DeepSeek, Grok and OpenAI where supported by the configured model. Gemini supports multiple configured keys. Provider availability, quotas, pricing and vision capability vary; a ChatGPT subscription is not an API key.
 
-The local product identity **SilverZAgents** does not mean model weights were trained or owned by SilverZ.Net. Each underlying model/component has its own license.
+## Offline setup
 
-## Readiness & lifecycle
+Fresh setup downloads Qwen separately and verifies the CPU runtime and selected model. Optional choices include DeepSeek Distill and supported vision. Model files are not included in the small Setup EXE.
 
-Opening the app wakes the selected brain. STOP, session completion, rest and minimize retain it. Full exit shuts down the application's verified owned local runtime.
+Use the application's model installation/repair controls if you selected no model or need another supported option. Verify the connection before starting work.
 
-Online readiness is the last successful connection check, not continuous availability. Startup/configuration checks may use tokens; healthy UI polling does not repeatedly call AI. After a failure, correct settings and explicitly reconnect.
+A text-only Local model cannot read image pixels. Enable/use a supported vision option, use readable text/context, or configure a capable Online provider. No model is guaranteed to understand every image or video frame.
 
-Work requires readiness, including prepared-content workflows. Installation, settings and diagnostics remain accessible when the brain is unavailable.
+## Hardware
 
-## Performance
+Local latency depends on CPU/GPU support, RAM, model size, context and concurrent jobs. Hardware acceleration uses supported backends; it does not overclock your PC. CPU mode is available when GPU acceleration is unsupported.
 
-Start with automatic hardware selection, then measure on the actual PC. CPU-only can help diagnose GPU/runtime problems. Compatible GPU acceleration may improve local inference; benefit depends on model, backend, drivers, memory and workload.
+CPU/GPU/RAM indicators report observed readings; unknown measurements may appear as a dash. Starting many profiles can increase queueing and memory use.
 
-More browser jobs do not automatically increase inference throughput. Several workers share admission to the local service. Increase concurrency gradually and compare model time separately from browser action time.
+## Generation and memory
 
-For lower token use, prefer prepared content where appropriate and concise, relevant approved business context. Exact approved FAQ matches can avoid generation in management. No fixed token-saving or speed-up percentage is guaranteed.
+Post interaction requests one plain-text response from current context. A separate AI reviewer or approval pass is not part of this path. Exact target, self-reply, editor ownership, Stop and no-replay boundaries remain.
 
-[Installation](INSTALL.md) · [Operational experience](OPERATIONS.md) · [Troubleshooting](TROUBLESHOOTING.md)
+Local generated-text memory retrieves at most two short writing references. It does not change model weights or guarantee fewer total tokens on every request; references consume prompt space. No additional model call is needed for the local lookup.
+
+[Local knowledge](OPERATIONS.md) · [Installation](INSTALL.md) · [Troubleshooting](TROUBLESHOOTING.md)
+

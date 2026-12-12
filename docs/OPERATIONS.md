@@ -1,39 +1,43 @@
-# Local knowledge & operational experience
+# Local knowledge and operational experience
 
-[Documentation](README.md) / Operational experience
+## What is saved
 
-SilverZAgents can reuse approved local knowledge and a bounded set of reviewed operational guidance. This is **not automatic model-weight training**, autonomous code improvement or unrestricted Internet collection.
+With local knowledge enabled, SilverZAgents saves AI-written **interaction Comment/Reply** immediately after composition, before any send acknowledgement.
 
-## Three different kinds of data
+The local generated-text store contains the output, language/task metadata, timestamps and occurrence counts. It does not add source posts, images, browser accounts, profiles or credentials. Prepared content is not imported as generated knowledge. Private Page/Profile inbox stores remain separate.
 
-| Data | Purpose |
-| --- | --- |
-| Approved business knowledge | User-supplied facts/FAQ used for relevant answers |
-| Local operational counters | Anonymous situation/action pass/fail evidence for fixed reviewed guidance |
-| Task history, drafts and logs | Workflow state, review and diagnostics; may contain task context |
+The generated-text database is `data/generated-knowledge.sqlite3` inside the application directory. Existing workflow history and aggregate statistics are separate.
 
-These should not be described as one shared customer-training database.
+## How it is used
 
-## How guidance is used
+A local full-text lookup selects up to two related references for the next task. Each prompt excerpt is limited to 350 characters. Reply retrieval uses the selected comment, with language/task filtering where known.
 
-Draft rejection supplies a correction. Only validated outcomes contribute success evidence. With sufficient evidence, fixed reviewed guidance can be selected for drafting; the current job uses a frozen policy.
+These are optional writing examples, not verified facts about the new post. They are not used to approve, reject, score or re-test the response. Stored duplicates are merged for storage only; this never blocks sending a new response.
 
-The layer cannot add executable commands, replace browser selectors, relax identity/quality checks or authorize retries. STOP, strict ordering, limits and uncertain-send guards remain authoritative.
+Local lookup makes no extra AI request. It is retrieval memory, not automatic training. Token/latency savings are not guaranteed for each call.
 
-A validated draft is not a submitted comment. Enter acknowledgement is not confirmed publication. Failed/skipped/unknown actions must not become successful-send examples.
+## Sharing choices
 
-## Local controls & sharing
+- **Share workflow statistics:** the existing aggregate-count contribution.
+- **Share AI-written content:** a separate, default-off consent for generated text.
 
-Operational assistance follows the local knowledge-assistance setting. The fixed-category counters contain no account IDs, URLs, post/message text or images and remain excluded from shared-knowledge upload batches.
+Enabling text sharing permits past saved and future generated output to sync while idle every 15 minutes when a root URL, pinned public key and connection token are configured. Manual Sync is available. Downloading shared knowledge does not require contributing.
 
-Other local history/logs are separate and can contain task context. Do not publish raw application databases or logs.
+Turning sharing off stops uploads, including pending batches; it does not recall material already received by a server. Without a configured server, content stays local. No hosted root service is provided by this release.
 
-Optional shared knowledge is disabled by default and requires deliberate configuration. This preview supplies no hosted endpoint or automatic cross-PC learning service. Customer conversations are not a shared training corpus.
+Outbound copies mask common email addresses, phone numbers, links and key patterns. Local originals remain unchanged. Names and other sensitive prose may remain; consider the content before opting in.
 
-## Practical expectations
+## Reliability
 
-A better-selected prompt may help an existing model handle a known drafting issue. It does not make a text-only model see images, guarantee lower latency or recover every changed Facebook layout.
+Signed, expiring pages protect root imports. Frozen batches and matching receipts prevent duplicate delivery after a lost acknowledgement. Imported root entries do not echo-upload. Transfers are bounded to 20 items/96 KB per batch and 10,000 characters per item; larger outputs remain local.
 
-Use approved context, measure inference separately from browser time, and start with small supervised sessions. [Models & hardware](MODELS.md) explains configuration choices.
+These are transport/integrity checks, not answer-quality rules.
 
-[Privacy](PRIVACY.md) · [Management knowledge](MANAGEMENT.md) · [Support](../SUPPORT.md)
+## Restricted group history
+
+Activity lists groups with recorded commenting restrictions from the current session and local 30-day history. This is not a live permission check.
+
+**Clear list** is available when a session is stopped. It clears recorded group URLs from the list while retaining failure counters, receipts and logs. A newly observed restriction may appear again. It does not leave/unblock a Facebook group.
+
+[Privacy](PRIVACY.md) · [Troubleshooting](TROUBLESHOOTING.md)
+
