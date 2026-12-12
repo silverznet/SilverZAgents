@@ -1,5 +1,17 @@
 # Changelog
 
+## 6.11.0 Preview 2 · 12 December 2026
+
+- Free single-profile Interaction only; app launch no longer requires activation. Paid workflows and multi-profile/browser orchestration retain license enforcement.
+- One plain-text contextual response without a separate AI reviewer/response-approval pipeline. Exact target/editor/self and no-replay boundaries remain.
+- AI-written Comment/Reply saved locally at composition and retrieved as up to two short writing references; explicit default-off text-sharing consent and signed incremental root protocol prepared. No hosted root service or model training.
+- Refined Light/Dark support, loading/motion and restricted-group history.
+- Added Clear list for restricted group URLs while retaining error counters, receipts and logs.
+- Corrected the protected client catalog to include the new restricted-group UI and generated-memory modules.
+- Extension 3.3.3. English Install/Upgrade retains prerequisite/model checks and separate default Qwen download.
+
+Earlier entries below describe their historical releases. Their startup-license and response-approval descriptions do not describe Preview 2.
+
 User-facing release history. Start with the [current preview](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1) or the [documentation](docs/README.md). Historical entries do not mean older installers remain available for download.
 
 ## 6.11.0 Preview 1 — 2026-11-30 · Big Update · Workflow reliability
@@ -174,5 +186,6 @@ Public preview: clean-PC installation and all real Facebook/browser combinations
 - Extension **3.3.2**, English Install / Upgrade and separate default Qwen download. Existing local settings and application data are preserved.
 
 **Upgrade notice:** obtain a license key before installing. Hardware-specific TPM/UAC activation and every real Facebook layout are not universally certified. Payload integrity signatures are separate from Windows Authenticode. This release does not add automatic updates, model-weight training or a hosted shared-knowledge service.
+
 
 

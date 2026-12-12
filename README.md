@@ -1,98 +1,71 @@
 <p align="center"><img src="assets/silverz-brand.png" width="88" alt="SilverZ"></p>
 <h1 align="center">SilverZAgents</h1>
 <p align="center"><strong>Your daily Facebook workflows. One supervised workspace.</strong></p>
-<p align="center">Windows x64 · Online & on-device AI · English / Vietnamese</p>
-<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/download/v6.11.0-preview.1/SilverZAgents-6.11.0-preview.1-Setup.exe"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.md">Documentation</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
+<p align="center">Windows x64 · Online / Offline / Hybrid · English / Vietnamese</p>
+<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
 
----
+**Current release: 6.11.0 Preview 2.** Single-profile **Interaction only** is free, and the application opens without activation. Group publishing, Page/Profile management, group-management tools, multi-profile/browser orchestration and other paid modules require a valid license.
 
-SilverZAgents is a Windows desktop assistant for repeatable Facebook work: reactions, contextual comments, optional replies, group publishing and assigned Page/Profile management. Configure the work, connect browsers you already use, and follow each session from one panel.
+SilverZAgents assists with configured Facebook work in browser profiles you already use. It does not import accounts, passwords, cookies or browser profiles. You choose the work, limits and AI provider, then start the session yourself.
 
-**Current release: [6.11.0 Preview 1 · Big Update](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1)**  
-**Activation required before opening the application: one license per PC.** Monthly, Yearly, Lifetime and six-month Giveaway plans; up to three days offline after successful validation. Contact [SilverZ](mailto:hello@silverz.net) for a key before upgrading.
+<table><tr><th>Light workspace</th><th>Dark workspace</th></tr><tr>
+<td><img src="assets/screenshots/workspace-light.png" width="270" alt="Light workspace"></td>
+<td><img src="assets/screenshots/workspace-dark.png" width="270" alt="Dark workspace"></td>
+</tr></table>
+<sub>Application screenshots with simulated jobs; illustrations may differ from the current build.</sub>
 
-Includes extension **3.3.2**. Updates are installed manually using the English **Upgrade** installer.
+## Choose your workflow
 
-<table>
-<tr><th>Light workspace</th><th>Dark workspace</th></tr>
-<tr>
-<td><img src="assets/screenshots/workspace-light.png" width="270" alt="SilverZAgents light workspace with session progress and run controls"></td>
-<td><img src="assets/screenshots/workspace-dark.png" width="270" alt="SilverZAgents dark workspace with the same session controls"></td>
-</tr>
-</table>
-<sub>Actual application interface with simulated jobs. Example counts do not represent live customer activity.</sub>
-
-## Built around the work you repeat
-
-| Workflow | What you can configure |
+| Workflow | What it does |
 | --- | --- |
-| Reactions & comments | Like, alternating Like/Love or selected random reactions; prepared text or contextual AI |
-| Optional Reply & Follow | Reply to other people's comments with configured limits; optional comment reactions and Follow |
-| Home or Groups | Independent interaction scope and bounded refresh cycles |
-| Group publishing | Text, images, multiple images, text + images, URLs and supported Facebook Share flows |
-| Page / Profile management | Explicit asset assignments, relevant notifications, comment handling and optional inbox |
-| Multiple profiles | Concurrent connected profiles with individual job details and stop conditions |
-| Run control | One run or loops, minutes/items, scheduled breaks, global and per-profile limits |
-| Visibility | Session activity, model/timing information, submitted counters, cursor labels and completion notifications |
+| Interaction only · free, single profile | Reactions, contextual or prepared comments, optional replies and Follow; Home or Groups scope |
+| Group publishing · licensed | Publish configured text/images/URLs to your selected group list, with limits and scheduling |
+| Page/Profile management · licensed | Assigned notifications, comment reactions/replies and optional inbox handling |
+| Multi-function / multi-profile · licensed | Owned workflow tabs and connected browser profiles with individual progress and limits |
+| Session controls | Play, Pause, Resume, Stop, item/time limits, loops and breaks |
+| Monitoring | Activity, model timings, resource readings, submitted/failure counters and restriction history |
 
-The browser keeps your existing sign-in. SilverZAgents does not import browser profiles, cookies, passwords or Facebook accounts. See [data and privacy](docs/PRIVACY.md).
+Browser layouts can change. Review sessions and use accounts/content you are authorized to manage.
 
 ## Start in four steps
 
-1. **Install & activate.** Download the [Setup EXE](https://github.com/silverznet/SilverZAgents/releases/download/v6.11.0-preview.1/SilverZAgents-6.11.0-preview.1-Setup.exe) and verify it against SHA256SUMS.txt from the [release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1).
-   On first launch, activate with your SilverZ license key. Activation may request Windows administrator approval for the machine-bound license store.
-2. **Connect.** Load the installed `extension` folder in each intended browser profile, then open the Facebook tab you want to use.
-3. **Choose the brain.** Configure your own Online API keys, or install/select an Offline model. Fresh setup defaults to a separate Qwen download.
-4. **Run a small session.** Choose a workflow and limit, wait for readiness, then start it yourself. Review Activity as it runs.
+1. Download **Setup EXE** and **SHA256SUMS.txt** from the [current release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2). Verify the hash, then install or choose **Upgrade** for an existing installation.
+2. Enable extension **3.3.3** from the installed extension folder in each intended browser profile. Reload it after upgrading.
+3. Choose **Offline**, **Online** or **Hybrid**. Fresh setup downloads Qwen separately and verifies the CPU runtime/model; Online needs your own API keys.
+4. Select **Interaction only**, set a small session limit and start when the connection and brain are ready. Activate in Settings only when using paid features.
 
-[Full setup](docs/INSTALL.md) · [First session](docs/GETTING-STARTED.md) · [Workflow guide](docs/WORKFLOWS.md)
+[Install / Upgrade](docs/INSTALL.md) · [First session](docs/GETTING-STARTED.md) · [Workflows](docs/WORKFLOWS.md)
 
-## Choose how AI runs
+## AI and local knowledge
 
-| Option | Use |
-| --- | --- |
-| **Online** | User-configured Gemini, DeepSeek, Grok or OpenAI; fallback uses configured providers |
-| **Hybrid** | Local-first generation with configured Online fallback under a shared deadline |
-| **Offline** | On-device Qwen, DeepSeek Distill or the available vision option after separate installation |
-| **Prepared content** | Use your supplied text/images without AI content generation |
+- **Offline:** generate locally using an installed supported model.
+- **Online:** use your configured API providers and available fallback.
+- **Hybrid:** Local handles text; a configured capable Online provider handles images, with technical fallback where available.
+- **Prepared content:** use your supplied content without AI generation.
 
-The selected brain wakes when the application opens. Readiness does not start Facebook work automatically. Local speed depends on the model, hardware and concurrent jobs; Online services have their own fees and limits. [Models & hardware](docs/MODELS.md)
+AI-written interaction comments/replies are saved locally as soon as composed. Up to two related snippets can assist the next request; they are writing references, not verified facts or response approval. Sharing AI-written text requires a separate, default-off choice and a configured root service. No hosted service or automatic model training is included.
 
-## What's new in 6.11
+[Models & hardware](docs/MODELS.md) · [Local knowledge](docs/OPERATIONS.md) · [Privacy](docs/PRIVACY.md)
 
-- Refreshed compact Light/Dark interface, hardware gauges and per-profile session visibility.
-- Play / Pause / Resume / Stop controls; paused jobs retain progress while time limits continue.
-- Concurrent workflow tabs within a profile, with independent owned jobs and shared limits.
-- Hybrid local-first generation and bounded Online fallback; at most two drafting attempts within one 60-second content budget.
-- Stronger language, context and exact Reply-target handling, without replaying uncertain sends.
-- Protected client startup activation, signed machine-bound leases and a three-day offline grace period.
+## Preview 2 highlights
 
-[Changelog](CHANGELOG.md) · [Release notes and downloads](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1)
+- One-pass contextual interaction without a separate response reviewer.
+- Local generated-text memory and explicit optional sharing.
+- Free single-profile interaction with paid-module activation.
+- Refined Light/Dark loading, motion and restricted-group history.
+- **Clear list** for recorded restricted groups, preserving failure counters and logs.
+- Protected client catalog includes all new UI/memory modules.
 
-## Documentation & help
+A submitted count means an acknowledged Enter action, not proof of Facebook publication or group approval. Model quality, speed and live layout compatibility vary. See [changelog](CHANGELOG.md) and [troubleshooting](docs/TROUBLESHOOTING.md).
 
-| I want to… | Read |
-| --- | --- |
-| Install, repair or upgrade | [Installation](docs/INSTALL.md) |
-| Configure my first session | [Quick start](docs/GETTING-STARTED.md) |
-| Understand workflows and limits | [Workflows](docs/WORKFLOWS.md) |
-| Choose Online / Offline AI | [Models](docs/MODELS.md) |
-| Manage an assigned Page/Profile | [Management](docs/MANAGEMENT.md) |
-| Understand local experience | [Operational experience](docs/OPERATIONS.md) |
-| Diagnose a stopped or unavailable session | [Troubleshooting](docs/TROUBLESHOOTING.md) |
-| Report a problem privately or publicly | [Support](SUPPORT.md) · [Security](SECURITY.md) |
+## Distribution
 
-## Distribution & preview status
+This public repository contains documentation and protected Windows downloads. The proprietary source master, client settings, keys, browser data and knowledge databases are not published. GitHub's automatic **Source code** archives contain this repository's documents, not an installable application.
 
-This is the official **distribution and documentation** repository. The application is proprietary; its source master is not published here. GitHub's automatic **Source code** archives contain repository documentation, not the Windows application.
+Core modules are compiled and selected resources encrypted. Internal payload signatures are not Windows Authenticode; Windows publisher/reputation warnings may remain. Updates are manual; there is no automatic client updater or hosted training service.
 
-6.11.0 Preview 1 is verified with automated regression, compiled UI, isolated Qwen CPU installation and Upgrade checks. Browser tests used simulated Facebook pages. Real layouts and customer hardware still need supervised observation; inbox delivery is not verified on every Messenger/Business Suite layout. A submitted count does not prove publication or group approval.
-
-Compiled modules and encrypted resources provide code protection, not an absolute defense against reverse engineering. Internal integrity signatures are not Windows Authenticode; Windows reputation/publisher warnings may remain. No automatic client updater, hosted brain or model-weight training service is included.
-
-Use accounts and content you are authorized to manage, respect group/platform rules, and review AI output.
-
----
+[Documentation](docs/README.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) · [License](LICENSE.txt)
 
 © 2026 **SilverZ.Net** · Developed by **Phạm Hồng Quang**  
-[Website](https://silverz.net) · [hello@silverz.net](mailto:hello@silverz.net) · [License](LICENSE.txt)
+[Website](https://silverz.net) · [hello@silverz.net](mailto:hello@silverz.net)
+

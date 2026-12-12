@@ -5,8 +5,8 @@ For product questions, commercial enquiries and private support arrangements:
 
 ## Before reporting
 
-1. Check [Troubleshooting](docs/TROUBLESHOOTING.md) and the current [release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.10.0-preview.1).
-2. Note the exact application and extension versions; current extension is **3.2.2**.
+1. Check [Troubleshooting](docs/TROUBLESHOOTING.md) and the current [release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2).
+2. Note the exact application and extension versions; current extension is **3.3.3**.
 3. Record the time, browser/profile mode, workflow and configured limits.
 4. Describe expected behavior and the last action you actually observed.
 
@@ -27,7 +27,7 @@ No guaranteed response time or long-term support schedule is stated for this pre
 - App / extension / Windows / browser versions.
 - Single-profile or multi-profile mode and number of concurrent jobs.
 - Interaction, publishing or management workflow.
-- Prepared / Online / Offline mode and model name, without keys.
+- Prepared / Online / Offline / Hybrid mode and model name, without keys.
 - Time/item limits, loop/rest settings and any per-profile overrides.
 - Minimal steps, expected result, actual result and timestamp.
 - A short sanitized error excerpt or redacted screenshot.
@@ -39,3 +39,4 @@ Use an in-app diagnostic export if available, review it locally and remove priva
 Do **not** upload full logs, databases, browser profiles, cookies, passwords, API keys, private group URLs, customer messages or unredacted post content to public issues. Never assume an exported file is safe without review.
 
 [Documentation](docs/README.md) · [Installation](docs/INSTALL.md) · [Data and privacy](docs/PRIVACY.md)
+
