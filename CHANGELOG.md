@@ -1,13 +1,33 @@
 # Changelog
 
-## 6.11.1 Preview 1 · 14 December 2026
+Notable changes are grouped by type. New entries use ISO 8601 dates and versioned comparison links. Historical entries retain their original descriptions.
 
-- Home-only interaction refreshes at cycle completion or safe error recovery, without Group batch refreshes. A nonfatal final refresh timeout warns without restarting completed work.
-- Native declined-comment notices are included in retained restricted-group history; Clear preserves receipts and error counters.
-- Fixed reaction-palette positioning, stale profile metadata at startup and background-tab readiness in extension 3.3.4.
-- Refined scope guidance, disabled-control labels, Activity logs and restricted-group screens.
-- Consolidated failure categories and availability checks while preserving exact-target, self-Reply, Stop/Pause and no-replay protections.
-- Real Edge observation: 25 primary and 6 Reply Enter submissions. An old-worker final refresh timeout was corrected afterward; the correction has regression coverage, with subsequent live acceptance still pending. No true declined-comment notice occurred during that run.
+## [6.11.1-preview.1] - 2026-12-14
+
+### Added
+- Local history of native Facebook declined-comment notices alongside restricted-group records. Clear list preserves receipts and error counters.
+
+### Changed
+- Home-only interaction refreshes at cycle completion or safe error recovery; Group batch/time settings are inactive on Home.
+- Refined scope guidance, disabled-control labels, Activity logs and restriction screens in English and Vietnamese.
+- Consolidated failure categories and availability checks while preserving exact-target, self-Reply, draft, Stop/Pause and no-replay protections.
+
+### Fixed
+- Reaction-palette scrolling that could dismiss the control before clicking.
+- Stale profile metadata at the start of a new run.
+- Background-tab readiness reporting in extension 3.3.4.
+- Home recovery detours and repeated recovery after nonfatal final-refresh timeouts.
+- A prepared-scope shortcut that could bypass Home publication exclusion.
+
+### Verification
+- 102 source Core checks, 23 installer/runtime-policy checks and 59 compiled-client UI checks passed; 127 native modules/resources verified.
+- Final EXE fresh Qwen installation and real CPU inference passed. Upgrade from 6.11.0 Preview 2 preserved fixture settings byte-for-byte and synthetic data; developer settings were unchanged.
+- Verified caches and existing compatible Python were reused. This is not clean-PC/full-network or every-hardware certification.
+
+### Known issues
+- A real Edge session submitted 25 primary comments and 6 Replies. Its old loaded worker timed out confirming final F5; subsequent corrections have regression coverage, with live acceptance still pending.
+- No true declined-comment notice occurred in that session; real rejection capture remains unverified.
+- Submitted counts mean acknowledged Enter, not Facebook publication or approval. Windows reputation warnings may remain; internal protection is not Windows Authenticode.
 
 ## 6.11.0 Preview 2 · 12 December 2026
 
@@ -198,3 +218,5 @@ Public preview: clean-PC installation and all real Facebook/browser combinations
 
 
 
+
+[6.11.1-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.11.0-preview.2...v6.11.1-preview.1
