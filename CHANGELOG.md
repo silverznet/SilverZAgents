@@ -1,5 +1,14 @@
 # Changelog
 
+## 6.11.1 Preview 1 · 14 December 2026
+
+- Home-only interaction refreshes at cycle completion or safe error recovery, without Group batch refreshes. A nonfatal final refresh timeout warns without restarting completed work.
+- Native declined-comment notices are included in retained restricted-group history; Clear preserves receipts and error counters.
+- Fixed reaction-palette positioning, stale profile metadata at startup and background-tab readiness in extension 3.3.4.
+- Refined scope guidance, disabled-control labels, Activity logs and restricted-group screens.
+- Consolidated failure categories and availability checks while preserving exact-target, self-Reply, Stop/Pause and no-replay protections.
+- Real Edge observation: 25 primary and 6 Reply Enter submissions. An old-worker final refresh timeout was corrected afterward; the correction has regression coverage, with subsequent live acceptance still pending. No true declined-comment notice occurred during that run.
+
 ## 6.11.0 Preview 2 · 12 December 2026
 
 - Free single-profile Interaction only; app launch no longer requires activation. Paid workflows and multi-profile/browser orchestration retain license enforcement.

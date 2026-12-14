@@ -2,7 +2,7 @@
 
 ## 1. Open and connect
 
-Install the [current version](INSTALL.md), enable extension **3.3.3** in the intended browser profile, and open its Facebook tab. Keep your sign-in in the browser; do not export cookies or credentials.
+Install the [current version](INSTALL.md), enable extension **3.3.4** in the intended browser profile, and open its Facebook tab. Keep your sign-in in the browser; do not export cookies or credentials.
 
 Open SilverZAgents. Activation is not required to open it or use single-profile **Interaction only**. The brain wakes on application startup; readiness does not run Facebook tasks automatically.
 

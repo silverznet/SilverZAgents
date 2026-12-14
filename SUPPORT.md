@@ -5,8 +5,8 @@ For product questions, commercial enquiries and private support arrangements:
 
 ## Before reporting
 
-1. Check [Troubleshooting](docs/TROUBLESHOOTING.md) and the current [release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2).
-2. Note the exact application and extension versions; current extension is **3.3.3**.
+1. Check [Troubleshooting](docs/TROUBLESHOOTING.md) and the current [release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.1-preview.1).
+2. Note the exact application and extension versions; current extension is **3.3.4**.
 3. Record the time, browser/profile mode, workflow and configured limits.
 4. Describe expected behavior and the last action you actually observed.
 

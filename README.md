@@ -2,9 +2,9 @@
 <h1 align="center">SilverZAgents</h1>
 <p align="center"><strong>Your daily Facebook workflows. One supervised workspace.</strong></p>
 <p align="center">Windows x64 · Online / Offline / Hybrid · English / Vietnamese</p>
-<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
+<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.1-preview.1"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
 
-**Current release: 6.11.0 Preview 2.** Single-profile **Interaction only** is free, and the application opens without activation. Group publishing, Page/Profile management, group-management tools, multi-profile/browser orchestration and other paid modules require a valid license.
+**Current release: 6.11.1 Preview 1.** Single-profile **Interaction only** is free, and the application opens without activation. Group publishing, Page/Profile management, group-management tools, multi-profile/browser orchestration and other paid modules require a valid license.
 
 SilverZAgents assists with configured Facebook work in browser profiles you already use. It does not import accounts, passwords, cookies or browser profiles. You choose the work, limits and AI provider, then start the session yourself.
 
@@ -29,8 +29,8 @@ Browser layouts can change. Review sessions and use accounts/content you are aut
 
 ## Start in four steps
 
-1. Download **Setup EXE** and **SHA256SUMS.txt** from the [current release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2). Verify the hash, then install or choose **Upgrade** for an existing installation.
-2. Enable extension **3.3.3** from the installed extension folder in each intended browser profile. Reload it after upgrading.
+1. Download **Setup EXE** and **SHA256SUMS.txt** from the [current release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.1-preview.1). Verify the hash, then install or choose **Upgrade** for an existing installation.
+2. Enable extension **3.3.4** from the installed extension folder in each intended browser profile. Reload it after upgrading.
 3. Choose **Offline**, **Online** or **Hybrid**. Fresh setup downloads Qwen separately and verifies the CPU runtime/model; Online needs your own API keys.
 4. Select **Interaction only**, set a small session limit and start when the connection and brain are ready. Activate in Settings only when using paid features.
 

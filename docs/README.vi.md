@@ -1,14 +1,14 @@
 # SilverZAgents · Hướng dẫn tiếng Việt
 
-**Bản hiện tại: 6.11.0 Preview 2 · extension 3.3.3 · Windows x64.**
+**Bản hiện tại: 6.11.1 Preview 1 · extension 3.3.4 · Windows x64.**
 
-[Tải bộ cài](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.2) · [Tài liệu English](README.md) · [Hỗ trợ](mailto:hello@silverz.net)
+[Tải bộ cài](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.1-preview.1) · [Tài liệu English](README.md) · [Hỗ trợ](mailto:hello@silverz.net)
 
 ## Bắt đầu
 
 1. Tải Setup EXE và SHA256SUMS.txt, đối chiếu mã SHA-256.
 2. Cài ứng dụng; nếu đã có, chọn **Upgrade** đúng thư mục cũ. Dừng phiên và thoát hẳn ứng dụng trước khi nâng cấp.
-3. Bật hoặc reload extension **3.3.3** trong từng hồ sơ trình duyệt muốn dùng; mở Facebook bằng tài khoản đã đăng nhập sẵn.
+3. Bật hoặc reload extension **3.3.4** trong từng hồ sơ trình duyệt muốn dùng; mở Facebook bằng tài khoản đã đăng nhập sẵn.
 4. Chọn bộ não, công việc và giới hạn nhỏ; đợi sẵn sàng rồi tự bấm Play.
 
 Bộ cài kiểm tra các thành phần cần thiết: Windows x64, Visual C++ x64, WebView2, Python tương thích, thư viện và model đã chọn. Python khác phiên bản vẫn được giữ nguyên; client cần ABI Python 3.14 x64 tương thích. Cài mới mặc định tải riêng Qwen và kiểm tra chạy model CPU; không báo hoàn tất nếu kiểm tra thất bại.

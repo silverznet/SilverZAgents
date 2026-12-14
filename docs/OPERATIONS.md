@@ -41,3 +41,10 @@ Activity lists groups with recorded commenting restrictions from the current ses
 
 [Privacy](PRIVACY.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
+
+
+## Home-only interaction (6.11.1)
+
+Choose Interaction only, then Task > Scope > Facebook Home. Agent works on Home without switching to Groups. Group batch/time refresh settings are inactive; Home refreshes at cycle completion or safe error recovery. Unknown sends, user drafts, unexpected dialogs and changed targets still stop safely. A nonfatal final refresh timeout is reported without replaying completed tasks.
+
+Restricted-group history includes native declined-comment notices observed while reading or cleaning up a task. It is a record of observed notices, not a live membership/restriction check. Enter is counted as submitted; no wait for approval or publication is added.

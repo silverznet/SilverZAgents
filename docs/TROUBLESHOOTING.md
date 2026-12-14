@@ -14,7 +14,7 @@ Native startup failures can occur before any server log output. Export the appli
 
 ## Browser disconnected
 
-Reload extension **3.3.3** in the intended browser profile, open its Facebook tab, and check the connected profile in the app. Do not supply cookies/passwords or create a replacement browser profile.
+Reload extension **3.3.4** in the intended browser profile, open its Facebook tab, and check the connected profile in the app. Do not supply cookies/passwords or create a replacement browser profile.
 
 Avoid closing or navigating the owned task tab during work. Background operation is intended; real browser/Facebook behavior still needs observation.
 
