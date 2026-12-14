@@ -17,9 +17,11 @@ Interface language controls the panel/extension. Contextual writing follows the 
 
 ## 3. Set a small limit
 
-Choose **Interaction only**, the intended browser/profile, and Home or Groups scope. Begin with a small post limit and one cycle. Reply and Follow are optional.
+Choose **Interaction only**, the intended browser/profile, and Home, Groups or Combined Home / Groups scope. Begin with a small post limit and one cycle. Reply and Follow are optional.
 
 A post is counted from its submitted main interaction; Reply has its own counters. Failed items are reported separately. A submitted Enter action is not confirmation of publication, delivery or group approval.
+
+For a combined cycle, choose **Combined Home / Groups** and set the Home percentage. The **50/50** button restores balance. For example, 20 posts at 30% divides into 6 Home + 14 Groups, not two 20-post runs. [Allocation details](WORKFLOWS.md#combined-home--groups)
 
 ## 4. Run and observe
 

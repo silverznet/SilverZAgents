@@ -1,8 +1,8 @@
 # SilverZAgents · Hướng dẫn tiếng Việt
 
-**Bản hiện tại: 6.11.1 Preview 1 · extension 3.3.4 · Windows x64.**
+**Bản hiện tại: 6.12.0 Preview 1 · extension 3.3.4 · Windows x64.**
 
-[Tải bộ cài](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.1-preview.1) · [Tài liệu English](README.md) · [Hỗ trợ](mailto:hello@silverz.net)
+[Tải bộ cài](https://github.com/silverznet/SilverZAgents/releases/tag/v6.12.0-preview.1) · [Tài liệu English](README.md) · [Hỗ trợ](mailto:hello@silverz.net)
 
 ## Bắt đầu
 
@@ -40,6 +40,15 @@ Mở sẵn trình duyệt đã đăng nhập. Agent không nhập, sao chép ho�
 Khi bật kho local, nội dung AI soạn cho Comment/Reply được lưu ngay và có thể tra cứu tối đa hai đoạn tham khảo ở lượt tiếp theo. Không dùng để duyệt hay kiểm thử lại câu trả lời; đây không phải huấn luyện lại model.
 
 Chia sẻ nội dung AI là công tắc riêng, mặc định tắt. Cần máy chủ/key/token trước khi sync; bản này chưa cung cấp dịch vụ root/cloud. Bản gửi che một số email, điện thoại, link và khóa phổ biến nhưng vẫn có thể còn tên riêng. [Chi tiết](OPERATIONS.md)
+
+## Kết hợp Home / Nhóm
+
+Vào **Nhiệm vụ → Công việc & phạm vi → Kết hợp Home / Nhóm**. Thanh trượt chọn tỷ lệ
+Home từ 0–100%, Nhóm nhận phần còn lại; nút **50/50** đưa về cân bằng và tự lưu.
+Ví dụ một vòng 20 bài, Home 30% = **6 bài Home → 14 bài Nhóm**, trên cùng tab công việc.
+Vòng theo phút chia cùng tổng thời gian. Giữ thứ tự nội dung dựng sẵn, bộ đếm và giới hạn chung;
+Reply tính riêng. Thiết lập đang chạy được đóng băng; thay đổi áp dụng cho lượt sau.
+Hết bài có thể kết thúc dưới chỉ tiêu, không cộng lượt giả hoặc tự chuyển chỉ tiêu thiếu sang nơi khác.
 
 ## Play / Pause / Stop
 

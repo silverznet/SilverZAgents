@@ -2,6 +2,31 @@
 
 Notable changes are grouped by type. New entries use ISO 8601 dates and versioned comparison links. Historical entries retain their original descriptions.
 
+## [6.12.0-preview.1] - 2026-12-14
+
+### Added
+- Combined Home / Groups interaction with a 0–100% Home slider, default 50/50 and quick balance reset.
+- Per-destination quota preview and progress within one unchanged cycle budget.
+- Browser/profile ratio inheritance with frozen settings for each started job.
+
+### Changed
+- Home and Groups run sequentially in the same owned task tab. A 20-post cycle at 30% is 6 Home + 14 Groups.
+- Time cycles retain one final deadline; prepared-content position and recovery budget continue across phases.
+- Refined allocation controls, true-value track fill, endpoints and English/Vietnamese labels.
+
+### Fixed
+- Prevented extra phase launch after Stop, rest, fatal errors or global time/post cutoffs.
+- Kept early feed exhaustion below target rather than presenting false completion.
+- Preserved explicit accessible slider labels and isolated per-profile allocation details.
+
+### Verification
+- 146 source Core/renderer checks, 66 installer/runtime/health checks and 74 protected-client UI checks passed; 127 native modules/resources verified.
+- Fresh default-Qwen installation and real CPU inference passed. Upgrade from 6.11.1 Preview 1 preserved fixture settings byte-for-byte and synthetic data; master settings were unchanged. Verified caches and an existing compatible Python were reused, not a clean-PC/full-network or every-hardware certification.
+
+### Known issues
+- Combined scope has not yet had a live Facebook acceptance run. Enter receipts do not establish Facebook publication.
+- Hardware/model/layout compatibility varies. Windows reputation warnings can remain.
+
 ## [6.11.1-preview.1] - 2026-12-14
 
 ### Added
@@ -41,7 +66,7 @@ Notable changes are grouped by type. New entries use ISO 8601 dates and versione
 
 Earlier entries below describe their historical releases. Their startup-license and response-approval descriptions do not describe Preview 2.
 
-User-facing release history. Start with the [current preview](https://github.com/silverznet/SilverZAgents/releases/tag/v6.11.0-preview.1) or the [documentation](docs/README.md). Historical entries do not mean older installers remain available for download.
+Historical release notes follow. Use the [current download](https://github.com/silverznet/SilverZAgents/releases/tag/v6.12.0-preview.1) or the [documentation](docs/README.md). Historical entries do not mean older installers remain available for download.
 
 ## 6.11.0 Preview 1 — 2026-11-30 · Big Update · Workflow reliability
 
@@ -220,3 +245,5 @@ Public preview: clean-PC installation and all real Facebook/browser combinations
 
 
 [6.11.1-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.11.0-preview.2...v6.11.1-preview.1
+
+[6.12.0-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.11.1-preview.1...v6.12.0-preview.1

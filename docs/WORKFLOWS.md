@@ -2,13 +2,30 @@
 
 ## Free interaction · one profile
 
-Select **Interaction only** and the intended Home or Groups scope. The worker reads current post text, available media context and relevant comments; AI generates one response. Prepared content can be used instead.
+Select **Interaction only** and the intended Home, Groups or Combined Home / Groups scope. The worker reads current post text, available media context and relevant comments; AI generates one response. Prepared content can be used instead.
 
 Configure reactions, Comment, optional Reply/Follow, content preferences and cycle limits. Reply targets other people's comments, not the signed-in account's own comment. Random Reply samples posts according to configuration; it does not require a reply on every post.
 
 An acknowledged Enter means Done for Comment/Reply; the worker does not wait to prove publication. Exact tab/post/editor targeting, protection of user drafts, Stop and no-replay of uncertain input remain.
 
 Unreadable context, unavailable controls, restrictions and technical failures may skip an item. Failed items are counted separately, not as submitted posts. Layouts and inference are not guaranteed on every live page.
+
+
+### Combined Home / Groups
+
+Under **Task → Work & scope**, choose **Combined Home / Groups**. Drag the Home percentage
+slider; Groups receives the remainder. **50/50** restores balance. Settings save automatically.
+
+For a 20-post cycle, 30% Home means **6 Home + 14 Groups**. Main-post counts determine the
+quota; Replies have separate counters. Odd totals round Home half up, leaving the exact remainder
+for Groups. A 0% or 100% setting skips the zero-quota destination. A time-based cycle shares its
+original total duration between both phases.
+
+The worker runs Home first, then Groups in the same task tab. It retains prepared-content order,
+session limits and its recovery budget across the transition. Stop, rest, global cutoffs and fatal
+errors prevent the next phase. Feed exhaustion can end below the requested quota; missing posts
+are not counted or automatically added to the other destination. Active settings are frozen at
+start, so edits affect subsequent runs. Existing Home-only and Groups-only choices remain.
 
 ## Group publishing · licensed
 
