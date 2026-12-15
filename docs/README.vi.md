@@ -1,8 +1,8 @@
 # SilverZAgents · Hướng dẫn tiếng Việt
 
-**Bản hiện tại: 6.12.0 Preview 1 · extension 3.3.4 · Windows x64.**
+**Bản hiện tại: 6.13.0 Preview 1 · extension 3.3.4 · Windows x64.**
 
-[Tải bộ cài](https://github.com/silverznet/SilverZAgents/releases/tag/v6.12.0-preview.1) · [Tài liệu English](README.md) · [Hỗ trợ](mailto:hello@silverz.net)
+[Tải bộ cài](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.0-preview.1) · [Tài liệu English](README.md) · [Hỗ trợ](mailto:hello@silverz.net)
 
 ## Bắt đầu
 
@@ -68,3 +68,11 @@ Không có auto-update client, máy chủ huấn luyện hoặc cam kết tiết
 
 © 2026 SilverZ.Net · Lập trình bởi Phạm Hồng Quang · hello@silverz.net
 
+
+## Cải tiến trong 6.13.0 Preview 1
+
+Comment/Reply tính hoàn tất khi đã gửi Enter, không chờ Facebook xác nhận xuất hiện. Lỗi popup hoặc nút thuộc bề mặt công việc đã nhận diện sẽ tải lại đúng tab và chuyển bài, giữ lượt đã gửi, không gửi lại thao tác lỗi. Lệnh Stop, yêu cầu xác minh và nội dung người dùng đang nhập vẫn được bảo vệ.
+
+Trong **Quản lý nhóm → Tìm & tham gia nhóm**, nhập từ khóa, ngưỡng thành viên và giới hạn tìm/tham gia/thời gian. Có thể chỉ lập danh sách hoặc tự gửi yêu cầu tới nhóm đủ điều kiện. Câu hỏi gia nhập dùng dữ liệu trả lời bạn cung cấp; thiếu dữ liệu sẽ để lại cho bạn xem xét. Đang chờ duyệt không có nghĩa đã được tham gia.
+
+**Xuất danh sách .txt** lưu các URL nhóm trong bộ lọc hiện tại, bao gồm mọi trang kết quả. Tìm nhóm mới và lọc nhóm đã lưu là hai thao tác riêng.
