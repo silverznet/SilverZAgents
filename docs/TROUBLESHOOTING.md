@@ -22,7 +22,7 @@ Avoid closing or navigating the owned task tab during work. Background operation
 
 Check the selected profile and Activity around the failure. Controls may move or be covered, editors may be unavailable, a group may restrict commenting, or an AI/transport request may fail.
 
-The worker must not click arbitrary alternatives or replay uncertain sends. Counts reflect submitted actions, not proven Facebook publication. Model text can be inaccurate even when the request succeeds.
+For recoverable popup/control errors on a known task surface, the worker reloads the owned tab and moves on. It preserves acknowledged submissions and does not replay the failed input. Stop, authentication checks, unknown pages and user drafts can still require your attention. The worker must not click arbitrary alternatives or replay uncertain sends. Counts reflect submitted actions, not proven Facebook publication. Model text can be inaccurate even when the request succeeds.
 
 ## Knowledge looks empty or unchanged
 
