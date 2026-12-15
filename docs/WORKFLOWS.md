@@ -6,7 +6,7 @@ Select **Interaction only** and the intended Home, Groups or Combined Home / Gro
 
 Configure reactions, Comment, optional Reply/Follow, content preferences and cycle limits. Reply targets other people's comments, not the signed-in account's own comment. Random Reply samples posts according to configuration; it does not require a reply on every post.
 
-An acknowledged Enter means Done for Comment/Reply; the worker does not wait to prove publication. Exact tab/post/editor targeting, protection of user drafts, Stop and no-replay of uncertain input remain.
+An acknowledged Enter means Done for Comment/Reply; the worker does not wait to prove publication. Supported popup/control failures reload the owned task tab and skip the failed item. Recorded submissions are retained. Exact tab/post/editor targeting, protection of user drafts, Stop and no-replay of uncertain input remain.
 
 Unreadable context, unavailable controls, restrictions and technical failures may skip an item. Failed items are counted separately, not as submitted posts. Layouts and inference are not guaranteed on every live page.
 
@@ -34,6 +34,14 @@ Provide the explicit target group list, content source and limits. Text can come
 Choose posts per group, order/repetition and scheduling. The task should use your configured material and targets; it does not authorize publishing to arbitrary groups.
 
 Group-management tools can list joined groups, search by keyword/member criteria and handle configured join/leave selections. Review selected targets before consequential membership actions. Listing restricted groups is a separate local diagnostic feature, not a live membership tool.
+
+## Group discovery and inventory · licensed
+
+Open **Group management → Find & join groups** to search Facebook for new groups. Enter one keyword phrase per line, a minimum member count and search/request/time limits. Choose **List only** to review candidates without joining, or **Find and auto-join** for configured eligible groups. Groups below the threshold can be retained for review.
+
+Optional membership-question handling uses the answer information you supply. Requests needing missing facts remain for review. Enable agreement to group rules only if you want that choice applied. A sent request may be pending; pending or uncertain results are never represented as approved membership or automatically resubmitted.
+
+The joined-group inventory is separate. **Search saved groups** filters the local inventory; it does not discover new groups. **Export .txt** saves every group URL matching the current filter across all pages, one URL per line. Review selected groups before leaving.
 
 ## Page/Profile management · licensed
 
