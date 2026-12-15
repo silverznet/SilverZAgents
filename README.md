@@ -2,9 +2,9 @@
 <h1 align="center">SilverZAgents</h1>
 <p align="center"><strong>Your daily Facebook workflows. One supervised workspace.</strong></p>
 <p align="center">Windows x64 · Online / Offline / Hybrid · English / Vietnamese</p>
-<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/tag/v6.12.0-preview.1"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
+<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.0-preview.1"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
 
-**Current release: 6.12.0 Preview 1.** Single-profile **Interaction only** is free, and the application opens without activation. Group publishing, Page/Profile management, group-management tools, multi-profile/browser orchestration and other paid modules require a valid license.
+**Current release: 6.13.0 Preview 1.** Single-profile **Interaction only** is free, and the application opens without activation. Group publishing, Page/Profile management, group-management tools, multi-profile/browser orchestration and other paid modules require a valid license.
 
 SilverZAgents assists with configured Facebook work in browser profiles you already use. It does not import accounts, passwords, cookies or browser profiles. You choose the work, limits and AI provider, then start the session yourself.
 
@@ -12,7 +12,7 @@ SilverZAgents assists with configured Facebook work in browser profiles you alre
 <td><img src="assets/screenshots/workspace-light.png" width="270" alt="Light workspace"></td>
 <td><img src="assets/screenshots/workspace-dark.png" width="270" alt="Dark workspace"></td>
 </tr></table>
-<sub>Application screenshots with simulated jobs; illustrations may differ from the current build.</sub>
+<sub>SilverZAgents workspace preview. Appearance may vary by theme and version.</sub>
 
 ## Choose your workflow
 
@@ -29,7 +29,7 @@ Browser layouts can change. Review sessions and use accounts/content you are aut
 
 ## Start in four steps
 
-1. Download **Setup EXE** and **SHA256SUMS.txt** from the [current release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.12.0-preview.1). Verify the hash, then install or choose **Upgrade** for an existing installation.
+1. Download **Setup EXE** and **SHA256SUMS.txt** from the [current release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.0-preview.1). Verify the hash, then install or choose **Upgrade** for an existing installation.
 2. Enable extension **3.3.4** from the installed extension folder in each intended browser profile. Reload it after upgrading.
 3. Choose **Offline**, **Online** or **Hybrid**. Fresh setup downloads Qwen separately and verifies the CPU runtime/model; Online needs your own API keys.
 4. Select **Interaction only**, set a small session limit and start when the connection and brain are ready. Activate in Settings only when using paid features.
@@ -47,19 +47,14 @@ AI-written interaction comments/replies are saved locally as soon as composed. U
 
 [Models & hardware](docs/MODELS.md) · [Local knowledge](docs/OPERATIONS.md) · [Privacy](docs/PRIVACY.md)
 
-## 6.12.0 Preview 1 highlights
+## 6.13.0 Preview 1 highlights
 
-<table><tr><th>Combined scope · Light</th><th>Combined scope · Dark</th></tr><tr>
-<td><img src="assets/screenshots/mixed-scope-light.png" width="270" alt="Home and Groups allocation in Light theme"></td>
-<td><img src="assets/screenshots/mixed-scope-dark.png" width="270" alt="Home and Groups allocation in Dark theme"></td>
-</tr></table>
-<sub>Actual protected-client renderer, isolated settings; no live social session.</sub>
-
-- **Combined Home / Groups:** split one cycle using a 0–100% Home slider; default 50/50.
-- **One total budget:** 20 posts at 30% means 6 Home posts, then 14 Group-feed posts in the same owned tab.
-- **Quick balance:** reset to 50/50, with automatic saving and a live quota preview.
-- **Independent job details:** Home/Groups breakdown alongside each profile's original cycle progress.
-- Prepared-content order, AI choices, reactions, optional Reply and Pause/Stop remain available.
+- **Smoother interaction flow:** acknowledged Enter completes Comment/Reply without waiting for Facebook delivery confirmation.
+- **Improved recovery:** supported popup and control failures reload the owned task tab, preserve recorded work and continue without replaying the failed input.
+- **Group discovery:** find groups by keywords and membership criteria, collect candidates or send configured membership requests.
+- **Membership questions:** optional AI answers use the information you provide; incomplete or uncertain requests remain visible for review.
+- **Group-list export:** save the filtered joined-group list as a plain .txt file.
+- Refined group-discovery settings and results, with English/Vietnamese support and clear pending states.
 
 A submitted count means an acknowledged Enter action, not proof of Facebook publication or group approval. Model quality, speed and live layout compatibility vary. See [changelog](CHANGELOG.md) and [troubleshooting](docs/TROUBLESHOOTING.md).
 
