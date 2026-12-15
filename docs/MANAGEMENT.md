@@ -2,7 +2,7 @@
 
 [Documentation](README.md) / Management
 
-**Current preview:** 6.12.0 Preview 1 · **Bundled extension:** 3.3.4
+**Current preview:** 6.13.0 Preview 1 · **Bundled extension:** 3.3.4
 
 Management requires a valid paid-module license and is a distinct, explicitly assigned workflow. It can inspect relevant notifications, handle comments on assigned posts and optionally process supported inbox threads. It does not switch Facebook identities or take ownership of browser profiles.
 
