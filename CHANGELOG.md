@@ -2,6 +2,23 @@
 
 Notable changes are grouped by type. New entries use ISO 8601 dates and versioned comparison links. Historical entries retain their original descriptions.
 
+## [6.13.0-preview.1] - 2026-12-15
+
+### Added
+- Keyword-based group discovery with member thresholds, review options and configurable search/join limits.
+- Optional membership-question handling based on supplied answer information.
+- Plain-text export of the filtered joined-group inventory.
+
+### Improved
+- Clearer group-discovery settings, result statuses and paginated lists.
+- Interaction recovery for supported popup/control failures on the owned task tab.
+- Comment/Reply flow completes on acknowledged Enter without waiting for Facebook delivery confirmation.
+
+### Fixed
+- Prevented popup cleanup failures from discarding recorded interaction progress.
+- Kept uncertain or failed inputs from being automatically replayed during recovery.
+- Preserved Stop, session limits and user-draft protections across recovery.
+
 ## [6.12.0-preview.1] - 2026-12-14
 
 ### Added
@@ -247,3 +264,5 @@ Public preview: clean-PC installation and all real Facebook/browser combinations
 [6.11.1-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.11.0-preview.2...v6.11.1-preview.1
 
 [6.12.0-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.11.1-preview.1...v6.12.0-preview.1
+
+[6.13.0-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.12.0-preview.1...v6.13.0-preview.1
