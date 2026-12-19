@@ -1,6 +1,6 @@
 # SilverZAgents documentation
 
-Current distribution: **6.13.0 Preview 1** · Windows x64 · extension **3.3.4**.
+Current distribution: **6.13.1 Preview 1** · Windows x64 · extension **3.3.4**.
 
 Single-profile **Interaction only** is free. Opening the app does not require activation; paid workflows and multi-profile/browser orchestration require a valid license.
 
@@ -16,5 +16,5 @@ Single-profile **Interaction only** is free. Opening the app does not require ac
 | Resolve an unavailable or stopped job | [Troubleshooting](TROUBLESHOOTING.md) |
 | Tiếng Việt | [Hướng dẫn tiếng Việt](README.vi.md) |
 
-[Downloads](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.0-preview.1) · [Changelog](../CHANGELOG.md) · [Support](../SUPPORT.md)
+[Downloads](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.1-preview.1) · [Changelog](../CHANGELOG.md) · [Support](../SUPPORT.md)
 
