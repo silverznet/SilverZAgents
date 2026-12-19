@@ -2,6 +2,19 @@
 
 Notable changes are grouped by type. New entries use ISO 8601 dates and versioned comparison links. Historical entries retain their original descriptions.
 
+## [6.13.1-preview.1] - 2026-12-19
+
+### Fixed
+- Improved interaction continuity after temporary Local Brain, popup and control failures.
+- Preserved completed submissions when optional Reply or cleanup fails.
+- Removed cumulative recovered-error stops from the interaction workflow.
+- Improved recovery from missing post links and temporary F5 timeouts.
+
+### Changed
+- Unified interaction recovery across Offline, Online and Hybrid.
+- Kept acknowledged Enter as completion, with no delivery-confirmation wait or replay of uncertain inputs.
+- Retained Pause/Stop, configured session limits and protection of the owned task tab.
+
 ## [6.13.0-preview.1] - 2026-12-15
 
 ### Added
@@ -266,3 +279,5 @@ Public preview: clean-PC installation and all real Facebook/browser combinations
 [6.12.0-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.11.1-preview.1...v6.12.0-preview.1
 
 [6.13.0-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.12.0-preview.1...v6.13.0-preview.1
+
+[6.13.1-preview.1]: https://github.com/silverznet/SilverZAgents/compare/v6.13.0-preview.1...v6.13.1-preview.1
