@@ -2,9 +2,9 @@
 <h1 align="center">SilverZAgents</h1>
 <p align="center"><strong>Your daily Facebook workflows. One supervised workspace.</strong></p>
 <p align="center">Windows x64 · Online / Offline / Hybrid · English / Vietnamese</p>
-<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.0-preview.1"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
+<p align="center"><a href="https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.1-preview.1"><strong>Download for Windows</strong></a> · <a href="docs/GETTING-STARTED.md">Quick start</a> · <a href="docs/README.vi.md">Tiếng Việt</a></p>
 
-**Current release: 6.13.0 Preview 1.** Single-profile **Interaction only** is free, and the application opens without activation. Group publishing, Page/Profile management, group-management tools, multi-profile/browser orchestration and other paid modules require a valid license.
+**Current release: 6.13.1 Preview 1.** Single-profile **Interaction only** is free, and the application opens without activation. Group publishing, Page/Profile management, group-management tools, multi-profile/browser orchestration and other paid modules require a valid license.
 
 SilverZAgents assists with configured Facebook work in browser profiles you already use. It does not import accounts, passwords, cookies or browser profiles. You choose the work, limits and AI provider, then start the session yourself.
 
@@ -29,7 +29,7 @@ Browser layouts can change. Review sessions and use accounts/content you are aut
 
 ## Start in four steps
 
-1. Download **Setup EXE** and **SHA256SUMS.txt** from the [current release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.0-preview.1). Verify the hash, then install or choose **Upgrade** for an existing installation.
+1. Download **Setup EXE** and **SHA256SUMS.txt** from the [current release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.1-preview.1). Verify the hash, then install or choose **Upgrade** for an existing installation.
 2. Enable extension **3.3.4** from the installed extension folder in each intended browser profile. Reload it after upgrading.
 3. Choose **Offline**, **Online** or **Hybrid**. Fresh setup downloads Qwen separately and verifies the CPU runtime/model; Online needs your own API keys.
 4. Select **Interaction only**, set a small session limit and start when the connection and brain are ready. Activate in Settings only when using paid features.
@@ -47,14 +47,13 @@ AI-written interaction comments/replies are saved locally as soon as composed. U
 
 [Models & hardware](docs/MODELS.md) · [Local knowledge](docs/OPERATIONS.md) · [Privacy](docs/PRIVACY.md)
 
-## 6.13.0 Preview 1 highlights
+## 6.13.1 Preview 1 highlights
 
-- **Smoother interaction flow:** acknowledged Enter completes Comment/Reply without waiting for Facebook delivery confirmation.
-- **Improved recovery:** supported popup and control failures reload the owned task tab, preserve recorded work and continue without replaying the failed input.
-- **Group discovery:** find groups by keywords and membership criteria, collect candidates or send configured membership requests.
-- **Membership questions:** optional AI answers use the information you provide; incomplete or uncertain requests remain visible for review.
-- **Group-list export:** save the filtered joined-group list as a plain .txt file.
-- Refined group-discovery settings and results, with English/Vietnamese support and clear pending states.
+- **Interaction continuity:** improved recovery when Local Brain or the current post interface temporarily fails.
+- **Consistent F5 recovery:** Local, Online and Hybrid share the same interaction recovery flow.
+- **Progress preserved:** acknowledged Comment/Reply submissions remain recorded during recovery; uncertain inputs are not replayed.
+- **More resilient reloads:** temporary reload failures can recover without ending the session.
+- Existing reactions, contextual comments, optional Reply, Home/Groups allocation and session controls remain available.
 
 A submitted count means an acknowledged Enter action, not proof of Facebook publication or group approval. Model quality, speed and live layout compatibility vary. See [changelog](CHANGELOG.md) and [troubleshooting](docs/TROUBLESHOOTING.md).
 
