@@ -6,7 +6,7 @@ Select **Interaction only** and the intended Home, Groups or Combined Home / Gro
 
 Configure reactions, Comment, optional Reply/Follow, content preferences and cycle limits. Reply targets other people's comments, not the signed-in account's own comment. Random Reply samples posts according to configuration; it does not require a reply on every post.
 
-An acknowledged Enter means Done for Comment/Reply; the worker does not wait to prove publication. Supported popup/control failures reload the owned task tab and skip the failed item. Recorded submissions are retained. Exact tab/post/editor targeting, protection of user drafts, Stop and no-replay of uncertain input remain.
+An acknowledged Enter means Done for Comment/Reply; the worker does not wait to prove publication. Temporary Local Brain, popup/control and read failures reload the owned task tab and skip the failed item. Temporary reload timeouts wait briefly and retry recovery. Recovered-error totals alone do not end an interaction session. Recorded submissions are retained. Exact tab/post/editor targeting, protection of user drafts, Stop and no-replay of uncertain input remain.
 
 Unreadable context, unavailable controls, restrictions and technical failures may skip an item. Failed items are counted separately, not as submitted posts. Layouts and inference are not guaranteed on every live page.
 
