@@ -1,13 +1,13 @@
 # Install, repair or upgrade
 
-Current distribution: **6.13.0 Preview 1**, Windows x64, extension **3.3.4**.
+Current distribution: **6.13.1 Preview 1**, Windows x64, extension **3.3.4**.
 
 ## Downloads
 
-Use the [current GitHub release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.0-preview.1):
+Use the [current GitHub release](https://github.com/silverznet/SilverZAgents/releases/tag/v6.13.1-preview.1):
 
-- **SilverZAgents-6.13.0-preview.1-Setup.exe** — recommended installer.
-- **SilverZAgents-6.13.0-preview.1-Windows.zip** — alternative distribution containing Setup and protected payload.
+- **SilverZAgents-6.13.1-preview.1-Setup.exe** — recommended installer.
+- **SilverZAgents-6.13.1-preview.1-Windows.zip** — alternative distribution containing Setup and protected payload.
 - **SHA256SUMS.txt** — hashes for both downloads.
 
 GitHub's Source code archives are documents, not the application. ZIP does not bundle all dependencies or models for a first-time offline installation.
@@ -19,7 +19,7 @@ Stop jobs and exit SilverZAgents fully. Keep an Internet connection for missing 
 Compare the downloaded file's SHA-256 with SHA256SUMS.txt, for example in PowerShell:
 
 ```powershell
-Get-FileHash .\SilverZAgents-6.13.0-preview.1-Setup.exe -Algorithm SHA256
+Get-FileHash .\SilverZAgents-6.13.1-preview.1-Setup.exe -Algorithm SHA256
 ```
 
 ## Guided setup
@@ -46,7 +46,7 @@ These checks cannot certify every PC, security product or GPU driver.
 ## Command-line installation
 
 ```cmd
-SilverZAgents-6.13.0-preview.1-Setup.exe --quiet --dir "D:\Apps\SilverZAgents" --model qwen
+SilverZAgents-6.13.1-preview.1-Setup.exe --quiet --dir "D:\Apps\SilverZAgents" --model qwen
 ```
 
 Use the same destination for an upgrade. Other model choices: `deepseek`, `vision`, `none`; `auto` is the default. The no-model option is appropriate if you intend to configure Online API access. Quiet setup may stop if a prerequisite needs elevation or a restart. Read the setup result/log rather than assuming that closing the window means success.
